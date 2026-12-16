@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/vjl-logo.svg" alt="VJL" width="240"></p>
+<p align="center"><img src="https://github.com/Verified-Julia/Vjl-Media/blob/main/vjl-logo/vjl-logo.png" alt="VJL" width="240"></p>
 
 # VJL
 
