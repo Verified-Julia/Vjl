@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Kamila Szewczyk
+# Copyright (c) 2026 Kamila Szewczyk, Simon Brandhorst, Tobias Schnieders
 # SPDX-License-Identifier: AGPL-3.0-only
 
 const LEAN_REVISION = "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9"

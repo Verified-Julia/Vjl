@@ -244,9 +244,5 @@ These programs are rejected or fail in the model, so they cannot be verified.
   default arguments; a call to one is checked as part of its caller.
 * That signed arithmetic does not wrap. The model wraps as Julia does; `overflow` goals
   help a proof that needs exact values, and `vjl_wrapping f` in a proof drops them for `f`.
-* A contract can state a property through a bounded search, as
-  `examples/algorithms/IsometryBacktrack.jl` and `examples/algorithms/SchreierSims.jl` (products of at most `n!`
-  generators) do. That the search expresses the intended property is an argument outside
-  VJL ([the argument for IsometryBacktrack](examples/algorithms/IsometryBacktrack/README.md)).
 * Strings are byte sequences; `length` counts characters as Julia does, also on invalid
   UTF-8.

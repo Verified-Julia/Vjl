@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Kamila Szewczyk
+# Copyright (c) 2026 Kamila Szewczyk, Simon Brandhorst, Tobias Schnieders
 # SPDX-License-Identifier: AGPL-3.0-only
 
 function dictionary_update(key::Int16, other::Int16, value::Int32, replacement::Int32)

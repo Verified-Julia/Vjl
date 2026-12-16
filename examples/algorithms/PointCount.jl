@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Kamila Szewczyk
+# Copyright (c) 2026 Kamila Szewczyk, Simon Brandhorst, Tobias Schnieders
 # SPDX-License-Identifier: AGPL-3.0-only
 
 @spec is_prime(p::Int64) = p >= 2 && all(d -> mod(p, d) != 0, 2:p-1)

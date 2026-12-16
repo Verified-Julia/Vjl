@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Kamila Szewczyk
+# Copyright (c) 2026 Kamila Szewczyk, Simon Brandhorst, Tobias Schnieders
 # SPDX-License-Identifier: AGPL-3.0-only
 
 function slice_length_or(v::Vector{Int64}, first::Int64, last::Int64)

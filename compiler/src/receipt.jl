@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Kamila Szewczyk
+# Copyright (c) 2026 Kamila Szewczyk, Simon Brandhorst, Tobias Schnieders
 # SPDX-License-Identifier: AGPL-3.0-only
 
 const RECEIPT_HEADER = "# VJL receipt. A record and a cache key, not evidence: `vjl verify --package` checks every proof again, and VJLContracts.check_environment compares these methods with the running process."

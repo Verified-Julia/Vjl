@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Kamila Szewczyk
+# Copyright (c) 2026 Kamila Szewczyk, Simon Brandhorst, Tobias Schnieders
 # SPDX-License-Identifier: AGPL-3.0-only
 
 both(xs...) = (ys = filter(!=("True"), collect(xs)); isempty(ys) ? "True" : join(map(paren, ys), " ∧ "))

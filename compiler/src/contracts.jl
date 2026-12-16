@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Kamila Szewczyk
+# Copyright (c) 2026 Kamila Szewczyk, Simon Brandhorst, Tobias Schnieders
 # SPDX-License-Identifier: AGPL-3.0-only
 
 using VJLContracts: VJLContracts, Annotation, Registry, Declaration, Unsupported, VjlReal, closedinterval, Spec

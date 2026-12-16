@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Kamila Szewczyk
+# Copyright (c) 2026 Kamila Szewczyk, Simon Brandhorst, Tobias Schnieders
 # SPDX-License-Identifier: AGPL-3.0-only
 
 supports(ep, key) = ep !== nothing && ep.alive && (c = get(ep.capabilities, key, nothing); c !== nothing && c !== false)

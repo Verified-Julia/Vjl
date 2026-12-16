@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Kamila Szewczyk
+# Copyright (c) 2026 Kamila Szewczyk, Simon Brandhorst, Tobias Schnieders
 # SPDX-License-Identifier: AGPL-3.0-only
 
 function pair_entry(i::Int64, j::Int64, x::Int64, y::Int64, lim::Int64, add::UInt64, cf::UInt64, lenf::UInt64,

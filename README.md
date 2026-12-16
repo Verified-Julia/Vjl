@@ -778,6 +778,6 @@ within ten seconds.
 
 ## License
 
-Copyright (c) 2026 Kamila Szewczyk. VJL is free software under the
+Copyright (c) 2026 Kamila Szewczyk, Simon Brandhorst, Tobias Schnieders. VJL is free software under the
 [GNU Affero General Public License, version 3](LICENSE). Source excerpts from other
 projects in `examples/` keep the licenses their README files name.

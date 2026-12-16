@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Kamila Szewczyk
+# Copyright (c) 2026 Kamila Szewczyk, Simon Brandhorst, Tobias Schnieders
 # SPDX-License-Identifier: AGPL-3.0-only
 
 @spec orb_marked(seen::Vector{UInt64}, z::BigInt) = bit(seen[1 + div(z, 64)], mod(z, 64)) == 1

@@ -21,7 +21,7 @@ proof, a slow check, an unsupported program) can be fixed later.
   `lean/VjlCheck.lean`. Cleverness belongs in `lean/Vjl/Proof/`, which the kernel checks.
 * `lean/Vjl` imports only Lean core and stays general. Proof files and `proofs/` may
   import Mathlib.
-* No comments in code. Explanations go in the docs.
+* No comments in code, because their lifespan is too short. Explanations go in the docs.
 * Use `lia`, not `omega`, in Lean proofs. In obligation proofs use `vjl_lia`, which keeps
   only the facts that bear on the goal; plain `lia` is slow in their large contexts.
 * Name types that exist only for contracts with a `Vjl` prefix (`VjlReal`).
