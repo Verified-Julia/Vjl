@@ -487,7 +487,7 @@ automation gets stronger. A proof may import modules beside it and shared module
 and rebuilds a module only when its text, an import or the program changes. A module is
 built in the sandbox, which can read the kept builds but write only the new one. `--module M`
 checks `M`, named as in `import` or by its file, against the builds of its imports, as in
-`vjl check examples/algorithms/Inflate.jl examples/algorithms/Inflate.lean --module Inflate.LittabP`.
+`vjl check examples/algorithms/IsometryBacktrack.jl examples/algorithms/IsometryBacktrack.lean --module IsometryBacktrack.Lattice`.
 Messages appear as each goal is elaborated. `vjl check` and a rejected verdict show the first error
 of each goal, then the number of errors by module and kind; they leave out deprecation
 warnings and linter output, which never fail a proof. `vjl check --all` shows every message.

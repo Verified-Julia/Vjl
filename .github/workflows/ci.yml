@@ -129,3 +129,21 @@ jobs:
       - run: podman build --build-arg MATHLIB_CACHE=0 --build-arg WITH_NEMO=0 -t vjl .
       - run: podman run --rm --security-opt 'unmask=/proc/*' vjl doctor
       - run: podman run --rm --security-opt 'unmask=/proc/*' vjl verify /opt/vjl/examples/basics/Abs.jl
+
+  cleanup:
+    if: always() && github.event.pull_request.head.repo.fork != true
+    needs: [lint, receipt, fast, full, container]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      API: repos/${{ github.repository }}/actions/artifacts
+    steps:
+      - name: Delete all stored artifacts
+        run: |
+          set -o pipefail
+          gh api --paginate "$API?per_page=100" --jq '.artifacts[].id' > artifacts
+          while read -r id; do gh api -X DELETE "$API/$id" < /dev/null; done < artifacts
+          echo "deleted $(wc -l < artifacts) artifacts"
