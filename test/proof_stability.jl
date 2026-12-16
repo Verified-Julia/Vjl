@@ -94,7 +94,7 @@ mktempdir() do dir
         proc = run(pipeline(ignorestatus(cmd); stdout = out, stderr = err))
         output, diagnostics = String(take!(out)), String(take!(err))
         proc.exitcode == status || error("$cmd: $output\n$diagnostics")
-        for expected in ("count_to.loop1 at $jl:6 skipped @invariant", "count_second.loop1 at $jl:19 skipped @decreases")
+        for expected in ("count_to.loop1 at $jl:9 skipped @invariant", "count_second.loop1 at $jl:22 skipped @decreases")
             count(expected, diagnostics) == 1 || error(diagnostics)
         end
         if cmd.exec[2] == "proof"
