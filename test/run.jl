@@ -116,7 +116,7 @@ end
 
 default_jobs() = max(1, min(Sys.CPU_THREADS, Int(Sys.total_memory() ÷ (4 << 30))))
 
-const SLOW = Set(["packages", "proof-stability", "Inflate", "conformance", "lean-library", "check",
+const SLOW = Set(["packages", "proof-stability", "conformance", "lean-library", "check",
                   "Hecke binary orbits", "primitive-evidence", "ReedSolomon", "IsometryBacktrack", "Partitions",
                   "Gamma64", "contracts", "ScalarMatrix", "FrequencyNormalisation", "Schoof", "ZZModRingArithmetic",
                   "SchreierSims", "SpougeGamma", "MappedSquares", "lsp", "PointCountSemiautomatic",

@@ -716,7 +716,6 @@ several examples include; their Lean laws are in `proofs/Nemo`. The examples in
 
 | Example | Verifies |
 | --- | --- |
-| `Inflate` | A raw DEFLATE decoder, equal to a reference semantics of the format on every input |
 | `Gamma64` | Gamma for every `Float64`: relative error 2^-52 plus 2^-1075 absolute, and IEEE special values |
 | `SpougeGamma` | Gamma(n/2) by Spouge's formula with explicit error bounds |
 | `SchreierSims` | Group membership and group order by the Schreier-Sims algorithm |
