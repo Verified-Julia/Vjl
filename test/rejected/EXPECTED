@@ -1,0 +1,163 @@
+Aliasing: storage shared by distinct Julia array headers
+AmbiguousLibraryCall: multiple @library contracts match
+AmbiguousLibraryKeywords: multiple @library contracts match
+ArrayAllocation: unrestricted_allocation.entry.cond
+ArrayAllocationCatch: disputed_array_boundary.entry.unsupported
+AtomicFieldWrite: write to the atomic field
+Axiom: the proof depends on the axiom Axiom.cheat
+BaseException: pisa2.entry.post
+BigIntIdentity: the builtin call ===(BigInt, BigInt)
+BoundscheckConversion: @boundscheck under @inbounds
+BoundscheckElided: BoundscheckElided.jl:9, calling checked_flag(::Int64)
+Captured: echo.entry.post(1)
+CaughtValue: lookup.entry.post(7)
+Circular: the kernel rejected the proof
+ContractThrows: zero.entry.post(0)
+DecreasesNotProved: the @decreases measure `n` of climb does not provably decrease
+DictionaryBuffer: storage shared by distinct Julia array headers
+DictionaryMissingKey: missing_key.entry.bounds(key)
+DivideByZero: quotient.entry.div(a,b)
+DomainOutside: zero_outside.entry.post(0).1
+DomainRequires: first_or_zero.Defined
+Dynamic: the builtin call getfield(Vector{Any}, Symbol)
+EmptyTuple: emptytup.entry.post(1)
+Escapes: must_be_positive.entry.cond(n)
+FalsePost: double.loop1.post
+FieldReadOrder: the access order for field
+FloatCancellation: cancel.entry.post(x)
+FloatEquality: == on Vector{Float64}, which Julia decides by floating-point comparison
+FloatIdentity: same.entry.unsupported
+ForgedImport: the proof imports
+Garbage: garbage.entry.post(junk)
+GlobalAlias: the global alias, which Main.Program imports from another module
+GlobalShadow: the name `n` stands for two things in the contract
+GuardTooWeak: next_or_zero.entry.post
+IdentityEquality: == on Tuple{Main.Program.S}, which Julia does not decide by comparing contents
+ImportedAssumption: the proof depends on the axiom ProofHelpers.assumed
+InboundsCaught: get_or.entry.bounds.v[i]
+InlineUndef: caught_inline_bits.entry.post
+InstanceCoverage: fixed_limit__u64.entry.post
+InstanceSelection: must select the same method
+InvariantAmbiguousName: names `i`, which is more than one local variable there
+LibraryClause: only @requires, @ensures, @modifies and @impure
+LibraryImpureArgument: @impure takes no arguments
+LibraryKeywordType: integer_flag.entry.post
+LibraryModifies: storage shared by distinct Julia array headers
+LibraryMutableField: cached_read.entry.post
+LibraryStoredHeader: storage shared by distinct Julia array headers
+LibraryVectorStorage: storage shared by distinct Julia array headers
+LostEffect: unchanged.entry.post(v)
+MappedSampleStorage: storage shared by distinct Julia array headers
+MatrixResizeGlobal: may resize a vector sharing storage with a fixed-shape matrix
+MatrixResizeLibrary: may resize a vector sharing storage with a fixed-shape matrix
+MatrixResizeLibraryNested: @library argument rows
+MatrixResizeLibraryRead: @library argument v
+MatrixResizeLibraryView: may resize a vector sharing storage with a fixed-shape matrix
+MatrixResizePop: may resize a vector sharing storage with a fixed-shape matrix
+MatrixResizePush: may resize a vector sharing storage with a fixed-shape matrix
+ModelField: the builtin call getfield(Main.Program.Frac, Symbol)
+ModelIdentity: the builtin call ===(Union{Nothing, Main.Program.Ring}, Nothing)
+ModuleName: in nameof(::Module): `foreigncall` expressions
+NamedTrue: f.entry.post(2)
+NarrowField: narrow.entry.post(p).1
+NativeDecide: the proof depends on the axiom
+NestedRowAlias: storage shared by distinct Julia array headers
+NoTermination: spin.loop1.measure.loop1
+OmittedBitsField: reading_available.entry.post
+OtherStatement: OtherStatement.verified does not state OtherStatement.Claims
+OutOfBounds: element.entry.bounds.v[i]
+OverflowedContract: double.entry.overflow.add(n)
+Overflow: double.entry.overflow.add(n)
+OwnConstructor: constructing a Main.Program.P in a contract: it has its own constructor
+OwnEquality: == on Main.Program.R, which Julia does not decide by comparing contents
+OwnModule: the program's own module as a value
+Piracy: to a function of another module for types it does not define
+ProgramLoadError: the program raised an error while loading
+RebindInContract: assignment to `x` in a contract: the name already stands for something
+Redefine: the proof does not import Gen.Redefine
+ResultParameter: a parameter or global named `result`
+SelfProof: the kernel rejected the proof
+ShadowedLength: `length` in a contract: the program gives this name another meaning
+ShadowedParameter: `length` in a contract: a variable of the contract has this name
+SharedRowStorage: storage shared by distinct Julia array headers
+SharedVectorStorage: storage shared by distinct Julia array headers
+ReachableDiagnostic: checked_dimension.entry.unsupported
+SignExtend: the builtin call sext_int(Type{Int64}, UInt8)
+SingletonTest: f.entry.post(1)
+SliceCatch: checked_slice.entry.post
+Sorry: the proof depends on the axiom sorryAx
+StaleException: stale.entry.post(1)
+StructDispatch: choose.entry.post(1)
+TupleDispatch: choose.entry.post(1)
+TupleReturnFresh: with_length.entry.fresh
+UnassignedField: with unassigned fields, which no claim covers
+UnassignedLocal: f.entry.unsupported
+UnboundedDictionaryPut: uncertain_rehash!.entry.overflow
+Unclaimed: a @requires or @ensures is on a method that is not claimed
+UndefinedPrecondition: positive_at.Defined
+UndefRead: Res.exc "UndefRefError"
+UndefBoolField: an uninitialised Bool inside an inline value can hold a byte other than 0 or 1
+Unmodified: clear_first.entry.modifies
+UnlistedResize: can resize an unlisted input buffer
+UnlistedInstance: declare concrete calls to this method
+UnsetGlobal: the global g, which has no value
+VectorGrowthCatch: grow_caught!.entry.overflow
+VectorGrowthDispatch: grow_dispatched_caught!.entry.overflow
+ModelBuiltin: only a concrete type defined outside Core and Base can be modelled
+ContractLocalShadow: the method assigns a local variable of this name
+DroppedThrowingCall: classify.entry.unsupported
+DroppedThrowingValue: boom.entry.unsupported
+CaughtOutOfMemory: f.entry.post
+UnwrittenField: unwritten_window.entry.post
+UnwrittenSlot: unwritten_slot.entry.post
+VectorDispatch: choose.entry.post(1)
+AnyFieldDispatch: choose.entry.post(2)
+AmbiguousDispatch: choose.entry.unsupported
+VectorTypeTest: test.entry.post(false)
+ExceptionType: missing_as_bounds.entry.post
+ExceptionField: failed_index.entry.post
+ExceptionMessage: error_message.entry.post
+ExceptionLazyMessage: root_message.entry
+ExceptionArray: failed_array.entry
+RethrowInner: outer_after_inner.entry.post
+RethrownExhaustion: swallowed.entry.post
+ExceptionUndefRef: read_unset.entry
+NestedTupleFalse: second.entry.post
+NestedPushFalse: push_item!.entry.post
+NestedUnlisted: clear_first.entry.modifies
+NestedWrongComponent: pick.entry.post
+NestedAlias: storage shared by distinct Julia array headers
+NestedFieldAlias: storage shared by distinct Julia array headers
+RethrowOutsideCatch: rethrow_outside.entry
+ContractInBranch: @requires, @ensures and @modifies must be the first statements of the function body
+ContractAfterStatement: @requires, @ensures and @modifies must be the first statements of the function body
+ReassignedParameter: the method assigns this parameter; write old(x) for its entry value
+ShiftCountTruncated: shift_past_width.entry.convert
+ShiftNegativeCount: shift_signed.entry.post
+WrappingExact: wadd.entry.post
+WrappingCallee: outer.entry.overflow
+PiracyUnion: for types it does not define
+ContractMatrixEnd: `end` in a matrix index in a contract
+ContractGlobalShadow: the method assigns a local variable of this name
+KeywordContract: which Julia generates for a function with keyword arguments or a closure
+SpecMeasureUndefined: a @decreases term that can be undefined
+StaleEntry: stale_entry!.loop1.post
+StaleGuard: stale_guard.loop1.post
+StaleLocal: stale_local.loop1.post
+FramesOff: room_sum.loop1.overflow
+StaleComponent: stale_component.loop1.post
+SimdReduction: a loop with optimiser hints such as @simd
+SimdRange: a loop with optimiser hints such as @simd
+AliasScopeConst: @aliasscope, which lets Julia move reads through a Const array
+VarargContract: a contract on a method with varargs
+VarargEmpty: a contract on a method with varargs
+LibraryResultType: declares the result type Int64, but Julia infers UInt8
+LibraryOwnContract: a method can have a Julia contract or a @library contract, not both
+ModifiesWithoutContract: @modifies without @requires or @ensures is not a contract
+ModifiesScalar: @modifies i, a parameter of type Int64 that holds no mutable storage
+GlobalVectorEquality: the global `buf` in a contract: contracts cannot read a global of type Vector{Int64}
+NamedSorry: named_sorry.entry.post
+open: the file name `open` is not a Lean identifier
+FalseModel: double.model
+KernelGoal: the kernel rejected the proof: KernelGoal.verified.vjl.«two.entry.post(1)»
+DroppedBeforeError: narrow_or_fail.entry.post(0)

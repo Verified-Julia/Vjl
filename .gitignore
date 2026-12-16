@@ -1,0 +1,14 @@
+.lake/
+attic/
+docs/
+compiler/Manifest*.toml
+contracts/Manifest*.toml
+examples/packages/**/Manifest*.toml
+*.minted
+*.log
+*.zip
+*.pdf
+lsp/Manifest*.toml
+lsp/vscode/node_modules/
+examples/packages/*/vjl/receipt.tsv
+*.vsix

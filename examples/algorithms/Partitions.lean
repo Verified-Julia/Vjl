@@ -1,0 +1,14 @@
+import Partitions.Search
+import Partitions.Sums
+import Partitions.Tables
+import Partitions.Descend
+import Partitions.Next
+import Partitions.Main
+import Partitions.MainEntry
+import Partitions.Domain
+
+namespace Partitions
+
+theorem verified : Claims := by vjl_verify
+
+end Partitions

@@ -1,0 +1,10 @@
+function rethrow_outside(k::Int64)
+    @ensures result != 2
+    try
+        rethrow(KeyError(k))
+    catch e
+        e isa KeyError && return 1
+        e isa ErrorException && return 2
+        return 0
+    end
+end

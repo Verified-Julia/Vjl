@@ -1,0 +1,14 @@
+import ReedSolomon.CodeProof
+import ReedSolomon.FieldExecution
+import ReedSolomon.LocatorExecution
+import ReedSolomon.Forney
+import ReedSolomon.GaussianProof
+import ReedSolomon.PGZProof
+import ReedSolomon.VandermondeProof
+import ReedSolomon.Decoders
+
+namespace ReedSolomon
+
+theorem verified : Claims := by vjl_verify
+
+end ReedSolomon

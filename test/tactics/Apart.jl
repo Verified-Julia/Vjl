@@ -1,0 +1,12 @@
+function fill_table(n::Int64)
+    @requires 0 <= n <= 1000
+    @ensures result == n
+    sentinel = Int64[]
+    table = Vector{Int64}[]
+    i = 0
+    while i < n
+        i = i + 1
+        push!(table, sentinel)
+    end
+    return length(table)
+end

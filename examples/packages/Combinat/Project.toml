@@ -1,0 +1,18 @@
+name = "Combinat"
+uuid = "e7cf7adb-b37d-4e8d-9aca-34ed3790b933"
+version = "0.1.0"
+
+[deps]
+VJLContracts = "b522032a-a50e-49fe-90c9-ff972acb8213"
+
+[sources]
+VJLContracts = {path = "../../../contracts"}
+
+[compat]
+julia = "1.13"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

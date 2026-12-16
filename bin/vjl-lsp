@@ -1,0 +1,67 @@
+#!/bin/sh
+self=$0
+while [ -h "$self" ]; do
+    dir=$(CDPATH='' cd -P -- "$(dirname -- "$self")" && pwd) || exit 2
+    link=$(readlink -- "$self") || exit 2
+    case $link in
+        /*) self=$link ;;
+        *) self=$dir/$link ;;
+    esac
+done
+root=$(CDPATH='' cd -P -- "$(dirname -- "$self")/.." && pwd) || exit 2
+
+if ! command -v lake >/dev/null 2>&1 && [ -x "${ELAN_HOME:-$HOME/.elan}/bin/lake" ]; then
+    PATH=${ELAN_HOME:-$HOME/.elan}/bin:$PATH
+    export PATH
+fi
+
+if [ -z "${VJL_JULIA:-}" ] && ! command -v julia >/dev/null 2>&1 && [ -x "$HOME/.juliaup/bin/julia" ]; then
+    PATH=$HOME/.juliaup/bin:$PATH
+    export PATH
+fi
+
+julia=${VJL_JULIA:-julia}
+if [ -z "${VJL_JULIA:-}${JULIAUP_CHANNEL:-}" ] && command -v juliaup >/dev/null 2>&1; then
+    case $("$julia" --startup-file=no --version 2>/dev/null) in
+        *" 1.13."*) ;;
+        *)
+            for channel in 1.13.4 1.13; do
+                if JULIAUP_CHANNEL=$channel "$julia" --startup-file=no --version 2>/dev/null | grep -q ' 1\.13\.'; then
+                    JULIAUP_CHANNEL=$channel
+                    export JULIAUP_CHANNEL
+                    break
+                fi
+            done ;;
+    esac
+fi
+if ! command -v "$julia" >/dev/null 2>&1; then
+    echo "vjl-lsp: Julia ('$julia') was not found; install Julia 1.13.4 or set VJL_JULIA" >&2
+    exit 2
+fi
+stale() {
+    env=$1
+    shift
+    manifest=$env/Manifest-v1.13.toml
+    [ -f "$manifest" ] || manifest=$env/Manifest.toml
+    [ -f "$manifest" ] || return 0
+    for file in "$@"; do
+        [ "$file" -nt "$manifest" ] && return 0
+    done
+    return 1
+}
+
+refresh() {
+    env=$1
+    shift
+    if stale "$env" "$@"; then
+        "$julia" --project="$env" --startup-file=no -e 'using Pkg; Pkg.resolve(); Pkg.instantiate()' >&2 </dev/null || exit 2
+        for manifest in "$env/Manifest-v1.13.toml" "$env/Manifest.toml"; do
+            [ -f "$manifest" ] && touch "$manifest"
+        done
+    fi
+}
+
+project=$root/lsp
+refresh "$root/compiler" "$root/compiler/Project.toml" "$root/contracts/Project.toml"
+refresh "$project" "$project/Project.toml" "$root/compiler/Project.toml" "$root/contracts/Project.toml"
+exec "$julia" --project="$project" --startup-file=no --history-file=no -e 'using VJLLanguageServer; exit(VJLLanguageServer.main(ARGS))' -- "$@"

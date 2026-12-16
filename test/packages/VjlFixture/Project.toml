@@ -1,0 +1,9 @@
+name = "VjlFixture"
+uuid = "0c5b8a4e-6f0e-4d1b-9a7e-2b8f3c1d4e5a"
+version = "0.1.0"
+
+[deps]
+VJLContracts = "b522032a-a50e-49fe-90c9-ff972acb8213"
+
+[sources]
+VJLContracts = {path = "../../../contracts"}

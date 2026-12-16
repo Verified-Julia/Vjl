@@ -1,0 +1,255 @@
+# Julia 1.13.4 c1ac32ab73354bbe9bb767f91e0a2b857141fe70
+callee	provider	method	source	line	sha256_or_commit	operation
+!	Base	Tuple{typeof(!), Bool}	base/bool.jl	37	4cf1e1ef4f9ee81a61835d1e6ac1f3ce95038f3c07898a6c5a7d452379d64810	not
+!=	Base	Tuple{typeof(!=), Any, Any}	base/operators.jl	320	6e2bcf7ef46e3e524de1e64deb5ee28333b997a99fe3fd8db744700184895f33	floatNe
+!=	Base	Tuple{typeof(!=), Any, Any}	base/operators.jl	320	6e2bcf7ef46e3e524de1e64deb5ee28333b997a99fe3fd8db744700184895f33	ne
+&	Base	Tuple{typeof(&), Bool, Bool}	base/bool.jl	40	4cf1e1ef4f9ee81a61835d1e6ac1f3ce95038f3c07898a6c5a7d452379d64810	and
+*	Base	Tuple{typeof(*), Integer, Integer}	base/int.jl	1059	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	bigMul
+*	Base	Tuple{typeof(*), T, T} where T<:Union{Float16, Float32, Float64}	base/float.jl	494	714e43ed3ee98e5bf83d4edded8da106d6eb2f737729f2189bea301aa80f4ca7	floatMul
+*	Base	Tuple{typeof(*), T, T} where T<:Union{Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}	base/int.jl	88	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	mul
+*	Base	Tuple{typeof(*), T, T} where T<:Union{Int128, UInt128}	base/int.jl	1048	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	mul
+*	Base	Tuple{typeof(*), Union{AbstractChar, AbstractString}, Vararg{Union{AbstractChar, AbstractString}}}	base/strings/basic.jl	257	3d47d3176baa90e7926f66145f21921de3d158835877662a45c342811ea2def6	strConcat
+*	Base.GMP	Tuple{typeof(*), BigInt, BigInt, BigInt}	base/gmp.jl	545	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigMul
+*	Base.GMP	Tuple{typeof(*), BigInt, BigInt}	base/gmp.jl	505	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigMul
+*	Base.GMP	Tuple{typeof(*), BigInt, Union{Int16, Int32, Int64, Int8}}	base/gmp.jl	566	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigMul
+*	Base.GMP	Tuple{typeof(*), BigInt, Union{UInt16, UInt32, UInt64, UInt8}}	base/gmp.jl	564	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigMul
+*	Base.GMP	Tuple{typeof(*), Union{Int16, Int32, Int64, Int8}, BigInt}	base/gmp.jl	567	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigMul
+*	Base.GMP	Tuple{typeof(*), Union{UInt16, UInt32, UInt64, UInt8}, BigInt}	base/gmp.jl	565	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigMul
+*	Base.GMP	Tuple{typeof(*), Vararg{BigInt, 4}}	base/gmp.jl	546	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigMul
+*	Base.GMP	Tuple{typeof(*), Vararg{BigInt, 5}}	base/gmp.jl	547	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigMul
++	Base	Tuple{typeof(+), Integer, Integer}	base/int.jl	1059	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	bigAdd
++	Base	Tuple{typeof(+), Number}	base/operators.jl	589	6e2bcf7ef46e3e524de1e64deb5ee28333b997a99fe3fd8db744700184895f33	identity
++	Base	Tuple{typeof(+), T, T} where T<:Union{Float16, Float32, Float64}	base/float.jl	492	714e43ed3ee98e5bf83d4edded8da106d6eb2f737729f2189bea301aa80f4ca7	floatAdd
++	Base	Tuple{typeof(+), T, T} where T<:Union{Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}	base/int.jl	87	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	add
++	Base.GMP	Tuple{typeof(+), BigInt, BigInt}	base/gmp.jl	505	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigAdd
++	Base.GMP	Tuple{typeof(+), BigInt, Union{Int16, Int32, Int64, Int8}}	base/gmp.jl	559	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigAdd
++	Base.GMP	Tuple{typeof(+), BigInt, Union{UInt16, UInt32, UInt64, UInt8}}	base/gmp.jl	553	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigAdd
++	Base.GMP	Tuple{typeof(+), Union{Int16, Int32, Int64, Int8}, BigInt}	base/gmp.jl	560	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigAdd
++	Base.GMP	Tuple{typeof(+), Union{UInt16, UInt32, UInt64, UInt8}, BigInt}	base/gmp.jl	554	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigAdd
+-	Base	Tuple{typeof(-), Integer, Integer}	base/int.jl	1059	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	bigSub
+-	Base	Tuple{typeof(-), T, T} where T<:Union{Float16, Float32, Float64}	base/float.jl	493	714e43ed3ee98e5bf83d4edded8da106d6eb2f737729f2189bea301aa80f4ca7	floatSub
+-	Base	Tuple{typeof(-), T, T} where T<:Union{Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}	base/int.jl	86	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	sub
+-	Base	Tuple{typeof(-), Union{Float16, Float32, Float64}}	base/float.jl	490	714e43ed3ee98e5bf83d4edded8da106d6eb2f737729f2189bea301aa80f4ca7	floatNeg
+-	Base	Tuple{typeof(-), Union{Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/int.jl	85	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	neg
+-	Base.GMP	Tuple{typeof(-), BigInt, BigInt}	base/gmp.jl	505	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigSub
+-	Base.GMP	Tuple{typeof(-), BigInt, Union{Int16, Int32, Int64, Int8}}	base/gmp.jl	561	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigSub
+-	Base.GMP	Tuple{typeof(-), BigInt, Union{UInt16, UInt32, UInt64, UInt8}}	base/gmp.jl	556	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigSub
+-	Base.GMP	Tuple{typeof(-), BigInt}	base/gmp.jl	573	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigNeg
+-	Base.GMP	Tuple{typeof(-), Union{Int16, Int32, Int64, Int8}, BigInt}	base/gmp.jl	562	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigSub
+-	Base.GMP	Tuple{typeof(-), Union{UInt16, UInt32, UInt64, UInt8}, BigInt}	base/gmp.jl	557	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigSub
+/	Base	Tuple{typeof(/), T, T} where T<:Union{Float16, Float32, Float64}	base/float.jl	495	714e43ed3ee98e5bf83d4edded8da106d6eb2f737729f2189bea301aa80f4ca7	floatDiv
+<	Base	Tuple{typeof(<), Real, Real}	base/promotion.jl	492	22dcacddb90e746239066659cb5a086eac7e968619f4aa32a25fd8a816ef51dc	lt
+<	Base	Tuple{typeof(<), T, T} where T<:Union{Float16, Float32, Float64}	base/float.jl	622	714e43ed3ee98e5bf83d4edded8da106d6eb2f737729f2189bea301aa80f4ca7	floatLt
+<	Base	Tuple{typeof(<), T, T} where T<:Union{Int128, Int16, Int32, Int64, Int8}	base/int.jl	83	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	lt
+<	Base	Tuple{typeof(<), T, T} where T<:Union{UInt128, UInt16, UInt32, UInt64, UInt8}	base/int.jl	564	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	lt
+<	Base	Tuple{typeof(<), Union{Int128, Int16, Int32, Int64, Int8}, Union{UInt128, UInt16, UInt32, UInt64, UInt8}}	base/int.jl	570	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	lt
+<	Base	Tuple{typeof(<), Union{UInt128, UInt16, UInt32, UInt64, UInt8}, Union{Int128, Int16, Int32, Int64, Int8}}	base/int.jl	571	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	lt
+<	Base.GMP	Tuple{typeof(<), BigInt, BigInt}	base/gmp.jl	746	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	lt
+<	Base.GMP	Tuple{typeof(<), BigInt, Integer}	base/gmp.jl	747	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	lt
+<	Base.GMP	Tuple{typeof(<), Integer, BigInt}	base/gmp.jl	748	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	lt
+<<	Base	Tuple{typeof(<<), Integer, Int64}	base/operators.jl	730	6e2bcf7ef46e3e524de1e64deb5ee28333b997a99fe3fd8db744700184895f33	bigShl
+<=	Base	Tuple{typeof(<=), Real, Real}	base/promotion.jl	493	22dcacddb90e746239066659cb5a086eac7e968619f4aa32a25fd8a816ef51dc	le
+<=	Base	Tuple{typeof(<=), T, T} where T<:Union{Float16, Float32, Float64}	base/float.jl	623	714e43ed3ee98e5bf83d4edded8da106d6eb2f737729f2189bea301aa80f4ca7	floatLe
+<=	Base	Tuple{typeof(<=), T, T} where T<:Union{Int128, Int16, Int32, Int64, Int8}	base/int.jl	565	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	le
+<=	Base	Tuple{typeof(<=), T, T} where T<:Union{UInt128, UInt16, UInt32, UInt64, UInt8}	base/int.jl	566	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	le
+<=	Base	Tuple{typeof(<=), Union{Int128, Int16, Int32, Int64, Int8}, Union{UInt128, UInt16, UInt32, UInt64, UInt8}}	base/int.jl	572	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	le
+<=	Base	Tuple{typeof(<=), Union{UInt128, UInt16, UInt32, UInt64, UInt8}, Union{Int128, Int16, Int32, Int64, Int8}}	base/int.jl	573	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	le
+<=	Base.GMP	Tuple{typeof(<=), BigInt, BigInt}	base/gmp.jl	740	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	le
+<=	Base.GMP	Tuple{typeof(<=), BigInt, Integer}	base/gmp.jl	741	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	le
+<=	Base.GMP	Tuple{typeof(<=), Integer, BigInt}	base/gmp.jl	742	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	le
+==	Base	Tuple{typeof(==), Arr, Arr} where Arr<:Union{Vector{Int128}, Vector{Int16}, Vector{Int32}, Vector{Int64}, Vector{Int8}, Vector{UInt128}, Vector{UInt16}, Vector{UInt32}, Vector{UInt64}, Vector{UInt8}}	base/array.jl	2167	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecEq
+==	Base	Tuple{typeof(==), Number, Number}	base/promotion.jl	491	22dcacddb90e746239066659cb5a086eac7e968619f4aa32a25fd8a816ef51dc	eq
+==	Base	Tuple{typeof(==), String, String}	base/strings/string.jl	190	ea56eca0e3058e1db6d050cf627e0f1c65cb352c315d781fea6bb74e0ba002bd	strEq
+==	Base	Tuple{typeof(==), T, T} where T<:Number	base/promotion.jl	641	22dcacddb90e746239066659cb5a086eac7e968619f4aa32a25fd8a816ef51dc	boolEq
+==	Base	Tuple{typeof(==), T, T} where T<:Number	base/promotion.jl	641	22dcacddb90e746239066659cb5a086eac7e968619f4aa32a25fd8a816ef51dc	eq
+==	Base	Tuple{typeof(==), T, T} where T<:Union{Float16, Float32, Float64}	base/float.jl	621	714e43ed3ee98e5bf83d4edded8da106d6eb2f737729f2189bea301aa80f4ca7	floatEq
+==	Base	Tuple{typeof(==), Union{Int128, Int16, Int32, Int64, Int8}, Union{UInt128, UInt16, UInt32, UInt64, UInt8}}	base/int.jl	568	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	eq
+==	Base	Tuple{typeof(==), Union{UInt128, UInt16, UInt32, UInt64, UInt8}, Union{Int128, Int16, Int32, Int64, Int8}}	base/int.jl	569	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	eq
+==	Base.GMP	Tuple{typeof(==), BigInt, BigInt}	base/gmp.jl	732	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	eq
+==	Base.GMP	Tuple{typeof(==), BigInt, Integer}	base/gmp.jl	733	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	eq
+==	Base.GMP	Tuple{typeof(==), Integer, BigInt}	base/gmp.jl	734	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	eq
+===	Core	Tuple{typeof(===), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	egal
+===	Core	Tuple{typeof(===), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	matrix egal
+>	Base	Tuple{typeof(>), Any, Any}	base/operators.jl	425	6e2bcf7ef46e3e524de1e64deb5ee28333b997a99fe3fd8db744700184895f33	swap+floatLt
+>	Base	Tuple{typeof(>), Any, Any}	base/operators.jl	425	6e2bcf7ef46e3e524de1e64deb5ee28333b997a99fe3fd8db744700184895f33	swap+lt
+>=	Base	Tuple{typeof(>=), Any, Any}	base/operators.jl	481	6e2bcf7ef46e3e524de1e64deb5ee28333b997a99fe3fd8db744700184895f33	swap+floatLe
+>=	Base	Tuple{typeof(>=), Any, Any}	base/operators.jl	481	6e2bcf7ef46e3e524de1e64deb5ee28333b997a99fe3fd8db744700184895f33	swap+le
+>>	Base	Tuple{typeof(>>), Integer, Int64}	base/operators.jl	771	6e2bcf7ef46e3e524de1e64deb5ee28333b997a99fe3fd8db744700184895f33	bigShr
+Array	Core	Tuple{Type{Vector{T}}, UndefInitializer, Int64} where T	base/boot.jl	647	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	vecFill
+Array	Core	Tuple{Type{Vector{T}}, UndefInitializer, Int64} where T	base/boot.jl	647	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	vecJunk
+Array	Core	Tuple{Type{Vector{T}}, UndefInitializer, Int64} where T	base/boot.jl	647	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	vecUndef
+Array	Core	Tuple{Type{Vector{T}}} where T	base/boot.jl	673	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	vecEmpty
+Array	Core	Tuple{Type{Vector{T}}} where T	base/boot.jl	673	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	vecEmptyVV
+Base.OneTo	Base	Tuple{Type{Base.OneTo}, T} where T<:Integer	base/range.jl	493	be9c7c9de162c14c3ceccabedf0efdd386945700f6a52ae2935577825392ca35	oneTo
+BigInt	Base.GMP	Tuple{Type{BigInt}, BigInt}	base/gmp.jl	286	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toBig
+BigInt	Base.GMP	Tuple{Type{BigInt}, Integer}	base/gmp.jl	329	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toBig
+BigInt	Base.GMP	Tuple{Type{BigInt}, Union{Int32, Int64}}	base/gmp.jl	315	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toBig
+BigInt	Base.GMP	Tuple{Type{BigInt}, Union{UInt32, UInt64}}	base/gmp.jl	316	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toBig
+Colon()	Base	Tuple{Colon, T, T} where T<:Real	base/range.jl	5	be9c7c9de162c14c3ceccabedf0efdd386945700f6a52ae2935577825392ca35	unitRange
+Dict	Base	Tuple{Type{Dict{K, V}}} where {K, V}	base/dict.jl	76	630b4d590d022ca96847f126c994c6134a97ca742c7849a4c3d698850f14b2de	dict.empty
+Float64	Base	Tuple{Type{Float64}, Int64}	base/float.jl	245	714e43ed3ee98e5bf83d4edded8da106d6eb2f737729f2189bea301aa80f4ca7	floatOfInt
+Int128	Base.GMP	Tuple{Type{T}, BigInt} where T<:Union{Int128, Int16, Int32, Int64, Int8}	base/gmp.jl	378	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toInt
+Int128	Core	Tuple{Type{Int128}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1011	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	identity
+Int128	Core	Tuple{Type{Int128}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1011	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	toInt
+Int16	Base.GMP	Tuple{Type{T}, BigInt} where T<:Union{Int128, Int16, Int32, Int64, Int8}	base/gmp.jl	378	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toInt
+Int16	Core	Tuple{Type{Int16}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1008	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	identity
+Int16	Core	Tuple{Type{Int16}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1008	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	toInt
+Int32	Base.GMP	Tuple{Type{T}, BigInt} where T<:Union{Int128, Int16, Int32, Int64, Int8}	base/gmp.jl	378	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toInt
+Int32	Core	Tuple{Type{Int32}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1009	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	identity
+Int32	Core	Tuple{Type{Int32}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1009	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	toInt
+Int64	Base.GMP	Tuple{Type{T}, BigInt} where T<:Union{Int128, Int16, Int32, Int64, Int8}	base/gmp.jl	378	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toInt
+Int64	Core	Tuple{Type{Int64}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1010	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	identity
+Int64	Core	Tuple{Type{Int64}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1010	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	toInt
+Int8	Base.GMP	Tuple{Type{T}, BigInt} where T<:Union{Int128, Int16, Int32, Int64, Int8}	base/gmp.jl	378	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toInt
+Int8	Core	Tuple{Type{Int8}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1007	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	identity
+Int8	Core	Tuple{Type{Int8}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1007	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	toInt
+UInt128	Base.GMP	Tuple{Type{T}, BigInt} where T<:Union{UInt128, UInt16, UInt32, UInt64, UInt8}	base/gmp.jl	369	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toInt
+UInt128	Core	Tuple{Type{UInt128}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1016	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	identity
+UInt128	Core	Tuple{Type{UInt128}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1016	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	toInt
+UInt16	Base.GMP	Tuple{Type{T}, BigInt} where T<:Union{UInt128, UInt16, UInt32, UInt64, UInt8}	base/gmp.jl	369	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toInt
+UInt16	Core	Tuple{Type{UInt16}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1013	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	identity
+UInt16	Core	Tuple{Type{UInt16}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1013	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	toInt
+UInt32	Base.GMP	Tuple{Type{T}, BigInt} where T<:Union{UInt128, UInt16, UInt32, UInt64, UInt8}	base/gmp.jl	369	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toInt
+UInt32	Core	Tuple{Type{UInt32}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1014	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	identity
+UInt32	Core	Tuple{Type{UInt32}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1014	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	toInt
+UInt64	Base.GMP	Tuple{Type{T}, BigInt} where T<:Union{UInt128, UInt16, UInt32, UInt64, UInt8}	base/gmp.jl	369	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toInt
+UInt64	Core	Tuple{Type{UInt64}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1015	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	identity
+UInt64	Core	Tuple{Type{UInt64}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1015	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	toInt
+UInt8	Base.GMP	Tuple{Type{T}, BigInt} where T<:Union{UInt128, UInt16, UInt32, UInt64, UInt8}	base/gmp.jl	369	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toInt
+UInt8	Core	Tuple{Type{UInt8}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1012	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	identity
+UInt8	Core	Tuple{Type{UInt8}, Union{Bool, Int128, Int16, Int32, Int64, Int8, UInt128, UInt16, UInt32, UInt64, UInt8}}	base/boot.jl	1012	1b52bf01e59e0a2b3d740a1db38012d65d804bf3686eee052165320abeff244b	toInt
+^	Base.GMP	Tuple{typeof(^), BigInt, Integer}	base/gmp.jl	667	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigPow
+_apply_iterate	Core	Tuple{typeof(Core._apply_iterate), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	expand SplatCall
+_collect	Base	Tuple{typeof(Base._collect), Any, Any, Base.EltypeUnknown, Union{Base.HasLength, Base.HasShape}}	base/array.jl	845	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	typed vector collection
+abs	Base	Tuple{typeof(abs), Signed}	base/int.jl	228	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	abs
+abs	Base	Tuple{typeof(abs), Signed}	base/int.jl	228	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	bigAbs
+abs	Base	Tuple{typeof(abs), Union{Float16, Float32, Float64}}	base/float.jl	698	714e43ed3ee98e5bf83d4edded8da106d6eb2f737729f2189bea301aa80f4ca7	floatAbs
+abs	Base	Tuple{typeof(abs), Unsigned}	base/int.jl	227	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	abs
+and_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	bit2.and
+append!	Base	Tuple{typeof(append!), Vector{T}, Union{Tuple, AbstractVector{<:T}}} where T	base/array.jl	1408	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecAppend
+ashr_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	bit2.ashr
+big	Base.GMP	Tuple{typeof(big), Integer}	base/gmp.jl	497	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	toBig
+bitcast	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	wrapTo
+convert	Base	Tuple{typeof(convert), Type{T}, Number} where T<:Number	base/number.jl	7	dd1b1f80924b73bd0042bd2c8a38200e5deefd8e8ba8b90e44d5e8a68612f4ac	toBig
+convert	Base	Tuple{typeof(convert), Type{T}, Number} where T<:Number	base/number.jl	7	dd1b1f80924b73bd0042bd2c8a38200e5deefd8e8ba8b90e44d5e8a68612f4ac	toInt
+convert	Base	Tuple{typeof(convert), Type{T}, T} where T<:Number	base/number.jl	6	dd1b1f80924b73bd0042bd2c8a38200e5deefd8e8ba8b90e44d5e8a68612f4ac	identity
+copy	Base	Tuple{typeof(copy), Array}	base/array.jl	379	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecCopy
+ctlz_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	bit1.leading
+ctpop_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	bit1.ones
+cttz_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	bit1.trailing
+decompose	Base	Tuple{typeof(Base.decompose), Float64}	base/float.jl	770	714e43ed3ee98e5bf83d4edded8da106d6eb2f737729f2189bea301aa80f4ca7	floatDecompose
+div	Base	Tuple{typeof(div), Any, Any}	base/div.jl	64	e540e1d904878211b37adcb768822b5977a4aa89618969feb23de4582ba08e1b	bigDiv
+div	Base	Tuple{typeof(div), Int128, Int128}	base/int.jl	1050	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	div
+div	Base	Tuple{typeof(div), T, T} where T<:Union{Int16, Int32, Int64, Int8}	base/int.jl	346	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	div
+div	Base	Tuple{typeof(div), T, T} where T<:Union{UInt16, UInt32, UInt64, UInt8}	base/int.jl	348	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	div
+div	Base	Tuple{typeof(div), UInt128, UInt128}	base/int.jl	1051	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	div
+div	Base.GMP	Tuple{typeof(div), BigInt, BigInt}	base/gmp.jl	516	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigDiv
+eachindex	Base	Tuple{typeof(eachindex), AbstractVector}	base/abstractarray.jl	325	8a11b9caa2824248c0fe6c1713e7fa2a4c7901302aa47e45957bf822a380374e	vecIndices
+empty!	Base	Tuple{typeof(empty!), Vector}	base/array.jl	2129	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecClear
+fill	Base	Tuple{typeof(fill), Any, Vararg{Union{Integer, AbstractUnitRange}}}	base/array.jl	571	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	matrix fill
+fill	Base	Tuple{typeof(fill), Any, Vararg{Union{Integer, AbstractUnitRange}}}	base/array.jl	571	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecFill
+first	Base	Tuple{typeof(first), AbstractArray}	base/abstractarray.jl	455	8a11b9caa2824248c0fe6c1713e7fa2a4c7901302aa47e45957bf822a380374e	vecFirst
+first	Base	Tuple{typeof(first), OrdinalRange{T}} where T	base/range.jl	856	be9c7c9de162c14c3ceccabedf0efdd386945700f6a52ae2935577825392ca35	field
+fld	Base	Tuple{typeof(fld), Real, Real}	base/div.jl	342	e540e1d904878211b37adcb768822b5977a4aa89618969feb23de4582ba08e1b	bigFld
+fld	Base	Tuple{typeof(fld), Signed, Unsigned}	base/div.jl	344	e540e1d904878211b37adcb768822b5977a4aa89618969feb23de4582ba08e1b	bigFld
+fld	Base	Tuple{typeof(fld), T, T} where T<:Union{AbstractFloat, Integer}	base/div.jl	336	e540e1d904878211b37adcb768822b5977a4aa89618969feb23de4582ba08e1b	fld
+fld	Base	Tuple{typeof(fld), Unsigned, Signed}	base/div.jl	345	e540e1d904878211b37adcb768822b5977a4aa89618969feb23de4582ba08e1b	bigFld
+fld	Base.GMP	Tuple{typeof(fld), BigInt, BigInt}	base/gmp.jl	517	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigFld
+get	Base	Tuple{typeof(get), Dict{K, V}, Any, Any} where {K, V}	base/dict.jl	504	630b4d590d022ca96847f126c994c6134a97ca742c7849a4c3d698850f14b2de	dict.getDefault
+getfield	Core	Tuple{typeof(getfield), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	field
+getfield	Core	Tuple{typeof(getfield), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	getMut
+getglobal	Core	Tuple{typeof(getglobal), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	expand ReadGlobal
+getindex	Base	Tuple{typeof(getindex), Array, AbstractUnitRange{<:Integer}}	base/array.jl	967	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecSlice
+getindex	Base	Tuple{typeof(getindex), Array, Int64, Int64, Vararg{Int64}}	base/array.jl	960	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	matrix get
+getindex	Base	Tuple{typeof(getindex), Array, Int64}	base/essentials.jl	972	d6f7cf7f4d6cb9f936be9aff34057d75eede38d17a9d7bbecfef9f0b64aebc3f	matrix get
+getindex	Base	Tuple{typeof(getindex), Array, Int64}	base/essentials.jl	972	d6f7cf7f4d6cb9f936be9aff34057d75eede38d17a9d7bbecfef9f0b64aebc3f	vecGet
+getindex	Base	Tuple{typeof(getindex), Dict{K, V}, Any} where {K, V}	base/dict.jl	477	630b4d590d022ca96847f126c994c6134a97ca742c7849a4c3d698850f14b2de	dict.get
+getindex	Base	Tuple{typeof(getindex), Tuple, Int64}	base/tuple.jl	33	9914de165b8f9ea9eadd018f9a821f06afc6e8369e4514bb6834f6a3b902e66a	field
+getindex	Base	Tuple{typeof(getindex), Type{T}, Vararg{Any}} where T	base/array.jl	433	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecEmpty
+getindex	Base	Tuple{typeof(getindex), Type{T}, Vararg{Any}} where T	base/array.jl	433	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecEmptyVV
+getindex	Base	Tuple{typeof(getindex), Type{T}, Vararg{Any}} where T	base/array.jl	433	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecOf
+getproperty	Base	Tuple{typeof(getproperty), Any, Symbol}	base/Base_compiler.jl	57	d0bbce1000ca98ea49643faa9e0076db9cef28ded5305635b4be5fc16fe5d883	definedField
+getproperty	Base	Tuple{typeof(getproperty), Any, Symbol}	base/Base_compiler.jl	57	d0bbce1000ca98ea49643faa9e0076db9cef28ded5305635b4be5fc16fe5d883	field
+getproperty	Base	Tuple{typeof(getproperty), Any, Symbol}	base/Base_compiler.jl	57	d0bbce1000ca98ea49643faa9e0076db9cef28ded5305635b4be5fc16fe5d883	getMut
+haskey	Base	Tuple{typeof(haskey), Dict, Any}	base/dict.jl	550	630b4d590d022ca96847f126c994c6134a97ca742c7849a4c3d698850f14b2de	dict.has
+ifelse	Core	Tuple{typeof(Core.ifelse), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	expand SelectValue
+in	Base	Tuple{typeof(in), Any, Any}	base/operators.jl	1371	6e2bcf7ef46e3e524de1e64deb5ee28333b997a99fe3fd8db744700184895f33	vecContains
+indexed_iterate	Base	Tuple{typeof(Base.indexed_iterate), Tuple, Int64, Any}	base/tuple.jl	163	9914de165b8f9ea9eadd018f9a821f06afc6e8369e4514bb6834f6a3b902e66a	indexedIterate
+indexed_iterate	Base	Tuple{typeof(Base.indexed_iterate), Tuple, Int64}	base/tuple.jl	163	9914de165b8f9ea9eadd018f9a821f06afc6e8369e4514bb6834f6a3b902e66a	indexedIterate
+isa	Core	Tuple{typeof(isa), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	expand TestTuple
+isa	Core	Tuple{typeof(isa), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	isa
+isdefined	Core	Tuple{typeof(isdefined), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	isAssigned
+isempty	Base	Tuple{typeof(isempty), AbstractArray}	base/abstractarray.jl	1259	8a11b9caa2824248c0fe6c1713e7fa2a4c7901302aa47e45957bf822a380374e	vecIsEmpty
+isequal	Base	Tuple{typeof(isequal), T, T} where T<:Union{Float16, Float32, Float64}	base/float.jl	625	714e43ed3ee98e5bf83d4edded8da106d6eb2f737729f2189bea301aa80f4ca7	floatIsEqual
+isfinite	Base	Tuple{typeof(isfinite), AbstractFloat}	base/float.jl	711	714e43ed3ee98e5bf83d4edded8da106d6eb2f737729f2189bea301aa80f4ca7	floatIsFinite
+isnan	Base	Tuple{typeof(isnan), AbstractFloat}	base/float.jl	708	714e43ed3ee98e5bf83d4edded8da106d6eb2f737729f2189bea301aa80f4ca7	floatIsNaN
+iterate	Base	Tuple{typeof(iterate), AbstractArray, Any}	base/abstractarray.jl	1247	8a11b9caa2824248c0fe6c1713e7fa2a4c7901302aa47e45957bf822a380374e	vecIter
+iterate	Base	Tuple{typeof(iterate), AbstractArray}	base/abstractarray.jl	1247	8a11b9caa2824248c0fe6c1713e7fa2a4c7901302aa47e45957bf822a380374e	vecIter
+iterate	Base	Tuple{typeof(iterate), OrdinalRange{T}, Any} where T	base/range.jl	926	be9c7c9de162c14c3ceccabedf0efdd386945700f6a52ae2935577825392ca35	oneToNext
+iterate	Base	Tuple{typeof(iterate), OrdinalRange{T}, Any} where T	base/range.jl	926	be9c7c9de162c14c3ceccabedf0efdd386945700f6a52ae2935577825392ca35	rangeNext
+iterate	Base	Tuple{typeof(iterate), OrdinalRange}	base/range.jl	924	be9c7c9de162c14c3ceccabedf0efdd386945700f6a52ae2935577825392ca35	oneToFirst
+iterate	Base	Tuple{typeof(iterate), OrdinalRange}	base/range.jl	924	be9c7c9de162c14c3ceccabedf0efdd386945700f6a52ae2935577825392ca35	rangeFirst
+last	Base	Tuple{typeof(last), Any}	base/abstractarray.jl	530	8a11b9caa2824248c0fe6c1713e7fa2a4c7901302aa47e45957bf822a380374e	vecLast
+last	Base	Tuple{typeof(last), OrdinalRange{T}} where T	base/range.jl	866	be9c7c9de162c14c3ceccabedf0efdd386945700f6a52ae2935577825392ca35	field
+lastindex	Base	Tuple{typeof(lastindex), AbstractArray}	base/abstractarray.jl	429	8a11b9caa2824248c0fe6c1713e7fa2a4c7901302aa47e45957bf822a380374e	vecLength
+length	Base	Tuple{typeof(length), AbstractArray}	base/essentials.jl	11	d6f7cf7f4d6cb9f936be9aff34057d75eede38d17a9d7bbecfef9f0b64aebc3f	matrix length
+length	Base	Tuple{typeof(length), AbstractArray}	base/essentials.jl	11	d6f7cf7f4d6cb9f936be9aff34057d75eede38d17a9d7bbecfef9f0b64aebc3f	vecLength
+length	Base	Tuple{typeof(length), AbstractUnitRange{T}} where T	base/range.jl	783	be9c7c9de162c14c3ceccabedf0efdd386945700f6a52ae2935577825392ca35	rangeLength
+length	Base	Tuple{typeof(length), Base.OneTo{T}} where T<:Union{Int128, Int64, UInt128, UInt64}	base/range.jl	806	be9c7c9de162c14c3ceccabedf0efdd386945700f6a52ae2935577825392ca35	field
+length	Base	Tuple{typeof(length), Dict}	base/dict.jl	708	630b4d590d022ca96847f126c994c6134a97ca742c7849a4c3d698850f14b2de	dict.size
+length	Base	Tuple{typeof(length), String}	base/strings/string.jl	540	ea56eca0e3058e1db6d050cf627e0f1c65cb352c315d781fea6bb74e0ba002bd	strLength
+lshr_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	bit2.lshr
+max	Base	Tuple{typeof(max), T, T} where T<:Real	base/promotion.jl	652	22dcacddb90e746239066659cb5a086eac7e968619f4aa32a25fd8a816ef51dc	max
+maximum	Base	Tuple{typeof(maximum), AbstractArray}	base/reducedim.jl	998	6a0c5269665e65124b5d84215ca853b6b8fb0fe281220736a0cee98eaa0ab8f3	vecMaximum
+min	Base	Tuple{typeof(min), T, T} where T<:Real	base/promotion.jl	653	22dcacddb90e746239066659cb5a086eac7e968619f4aa32a25fd8a816ef51dc	min
+minimum	Base	Tuple{typeof(minimum), AbstractArray}	base/reducedim.jl	998	6a0c5269665e65124b5d84215ca853b6b8fb0fe281220736a0cee98eaa0ab8f3	vecMinimum
+mod	Base	Tuple{typeof(mod), Real, Real}	base/promotion.jl	496	22dcacddb90e746239066659cb5a086eac7e968619f4aa32a25fd8a816ef51dc	bigMod
+mod	Base	Tuple{typeof(mod), T, T} where T<:Integer	base/int.jl	330	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	mod
+mod	Base	Tuple{typeof(mod), T, T} where T<:Unsigned	base/int.jl	342	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	mod
+mod	Base	Tuple{typeof(mod), Unsigned, Signed}	base/int.jl	338	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	bigMod
+mod	Base.GMP	Tuple{typeof(mod), BigInt, BigInt}	base/gmp.jl	505	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigMod
+not_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	bit1.not
+not_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	not
+or_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	bit2.or
+pop!	Base	Tuple{typeof(pop!), Vector}	base/array.jl	1674	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecPop
+push!	Base	Tuple{typeof(push!), Vector{T}, Any} where T	base/array.jl	1339	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecPush
+reinterpret	Base	Tuple{typeof(reinterpret), Type{Out}, Any} where Out	base/essentials.jl	785	d6f7cf7f4d6cb9f936be9aff34057d75eede38d17a9d7bbecfef9f0b64aebc3f	floatFromBits
+rem	Base	Tuple{typeof(rem), Int128, Int128}	base/int.jl	1053	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	rem
+rem	Base	Tuple{typeof(rem), Real, Real}	base/promotion.jl	495	22dcacddb90e746239066659cb5a086eac7e968619f4aa32a25fd8a816ef51dc	bigRem
+rem	Base	Tuple{typeof(rem), T, T} where T<:Union{Int16, Int32, Int64, Int8}	base/int.jl	347	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	rem
+rem	Base	Tuple{typeof(rem), T, T} where T<:Union{UInt16, UInt32, UInt64, UInt8}	base/int.jl	349	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	rem
+rem	Base	Tuple{typeof(rem), UInt128, UInt128}	base/int.jl	1054	a0679da341e4b83bf7b72e56cf1846aa936e212354960e7b80e75aa985450e5e	rem
+rem	Base.GMP	Tuple{typeof(rem), BigInt, BigInt}	base/gmp.jl	505	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	bigRem
+reshape	Base	Tuple{typeof(reshape), AbstractArray, Vararg{Int64}}	base/reshapedarray.jl	133	3f8c0b954e85ebc7e6488f55152c5077214871c6be4695a63cd8e417ce2bb163	matrix reshape
+reverse	Base	Tuple{typeof(reverse), AbstractVector}	base/array.jl	2245	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecReverse
+reverse!	Base	Tuple{typeof(reverse!), AbstractVector}	base/array.jl	2245	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecReverseInPlace
+setfield!	Core	Tuple{typeof(setfield!), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	setMut
+setglobal!	Core	Tuple{typeof(setglobal!), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	expand WriteGlobal
+setindex!	Base	Tuple{typeof(setindex!), Array{T}, Any, Int64, Int64, Vararg{Int64}} where T	base/array.jl	1028	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	matrix set
+setindex!	Base	Tuple{typeof(setindex!), Array{T}, Any, Int64} where T	base/array.jl	1017	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	matrix set
+setindex!	Base	Tuple{typeof(setindex!), Array{T}, Any, Int64} where T	base/array.jl	1017	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecSet
+setindex!	Base	Tuple{typeof(setindex!), Dict{K, V}, Any, K} where {K, V}	base/dict.jl	356	630b4d590d022ca96847f126c994c6134a97ca742c7849a4c3d698850f14b2de	dict.put
+setproperty!	Base	Tuple{typeof(setproperty!), Any, Symbol, Any}	base/Base_compiler.jl	58	d0bbce1000ca98ea49643faa9e0076db9cef28ded5305635b4be5fc16fe5d883	setMut
+sext_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	wrapTo
+shl_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	bit2.shl
+size	Base	Tuple{typeof(size), AbstractArray, Any}	base/abstractarray.jl	42	8a11b9caa2824248c0fe6c1713e7fa2a4c7901302aa47e45957bf822a380374e	matrix dimension
+size	Base	Tuple{typeof(size), Array}	base/essentials.jl	10	d6f7cf7f4d6cb9f936be9aff34057d75eede38d17a9d7bbecfef9f0b64aebc3f	matrix size
+size	Base	Tuple{typeof(size), Array}	base/essentials.jl	10	d6f7cf7f4d6cb9f936be9aff34057d75eede38d17a9d7bbecfef9f0b64aebc3f	vecSize
+sort!	Base.Sort	Tuple{typeof(sort!), AbstractVector{T}} where T	base/sort.jl	1734	e0f5566246e36560ad01fa8c29e0709ff1afaecd04653025f77e1611d3585b5a	vecSort
+sqrt	Base.Math	Tuple{typeof(sqrt), Union{Float32, Float64}}	base/math.jl	644	701bebcbb4bed944f2ad24ea3d9b8d4a2abdc142d355da3d546d8b8d6c48f69b	floatSqrt
+sum	Base	Tuple{typeof(sum), AbstractArray}	base/reducedim.jl	998	6a0c5269665e65124b5d84215ca853b6b8fb0fe281220736a0cee98eaa0ab8f3	vecSum
+sum	Base.GMP	Tuple{typeof(sum), Union{Tuple{BigInt, Vararg{BigInt}}, AbstractArray{BigInt}}}	base/gmp.jl	692	80a67cd144ab559b2f81b8153ce443ad4bcd6d845869d2d38712ee0fd34bdf4c	vecBigSum
+trunc_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	wrapTo
+tuple	Core	Tuple{typeof(tuple), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	tuple
+typeassert	Core	Tuple{typeof(typeassert), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	assertType
+typeassert	Core	Tuple{typeof(typeassert), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	expand AssertTuple
+typeassert	Core	Tuple{typeof(typeassert), Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	identity
+vcat	Base	Tuple{typeof(vcat), Vararg{Union{Number, AbstractArray}}}	base/abstractarray.jl	2144	8a11b9caa2824248c0fe6c1713e7fa2a4c7901302aa47e45957bf822a380374e	vecOf+vecConcat
+vcat	Base	Tuple{typeof(vcat), Vararg{Vector{T}}} where T	base/array.jl	2325	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecConcat
+vcat	SparseArrays	Tuple{typeof(vcat), Union{Number, AbstractVecOrMat{<:Number}}, Vararg{Union{Number, AbstractVecOrMat{<:Number}}}}	stdlib/v1.13/SparseArrays/src/sparsevector.jl	1291	78a82a6c3fa7e926f05320dd66544f3b80d54019f5f6ac95e9e88b9c377f4a16	vecOf+vecConcat
+vect	Base	Tuple{typeof(Base.vect), Vararg{T}} where T	base/array.jl	159	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecOf
+xor_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	bit2.xor
+xor_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	expand BooleanXor
+zeros	Base	Tuple{typeof(zeros), Type{T}, Vararg{Union{Integer, AbstractUnitRange}}} where T	base/array.jl	622	32f35a7a025dcd82be6591233540230a648b87e335ed987aac94ca64434bb182	vecFill
+zext_int	Core	Tuple{Core.IntrinsicFunction, Vararg{Any}}	Julia runtime	0	c1ac32ab73354bbe9bb767f91e0a2b857141fe70	expand ExtendBoolean
+|	Base	Tuple{typeof(|), Bool, Bool}	base/bool.jl	41	4cf1e1ef4f9ee81a61835d1e6ac1f3ce95038f3c07898a6c5a7d452379d64810	or

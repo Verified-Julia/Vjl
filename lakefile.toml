@@ -1,0 +1,33 @@
+name = "vjl"
+version = "0.2.0"
+defaultTargets = ["Vjl"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Vjl"
+srcDir = "lean"
+globs = ["Vjl.*"]
+moreLeanArgs = ["-j1"]
+precompileModules = true
+
+[[lean_lib]]
+name = "Gen"
+srcDir = ".lake/gen"
+globs = ["Gen.+"]
+
+[[lean_exe]]
+name = "vjl-check"
+root = "VjlCheck"
+srcDir = "lean"
+supportInterpreter = true
+moreLinkArgs = ["-lleanshared"]
+
+[[lean_exe]]
+name = "vjl-export"
+root = "VjlExport"
+srcDir = "lean"
+supportInterpreter = true

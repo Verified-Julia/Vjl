@@ -1,0 +1,9 @@
+import Gen.Compositions
+
+open Vjl Compositions
+
+example : compositions.requires 60 ∧ ¬compositions.requires 61 := by
+  change (1 ≤ (60 : Int) ∧ (60 : Int) ≤ 60) ∧ ¬(1 ≤ (61 : Int) ∧ 61 ≤ 60)
+  decide
+
+example : (2:Int)^59 * 8 ≤ IntTy.i64.max - 2 ∧ IntTy.i64.max - 2 < (2:Int)^60 * 8 := by decide

@@ -1,0 +1,12 @@
+function scrub!(v::Vector{Int64})
+    @modifies v
+    empty!(v)
+    return nothing
+end
+
+function caller!(v::Vector{Int64})
+    @modifies v
+    @ensures true
+    scrub!(v)
+    return nothing
+end

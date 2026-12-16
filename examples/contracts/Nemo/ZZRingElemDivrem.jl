@@ -1,0 +1,9 @@
+@library function Nemo.tdivrem(a::ZZRingElem, b::ZZRingElem)::Tuple{ZZRingElem,ZZRingElem}
+    @requires b != 0
+    @ensures result[1] == div(a, b) && result[2] == rem(a, b)
+end
+
+@library function Nemo.fdivrem(a::ZZRingElem, b::ZZRingElem)::Tuple{ZZRingElem,ZZRingElem}
+    @requires b != 0
+    @ensures result[1] == fld(a, b) && result[2] == mod(a, b)
+end

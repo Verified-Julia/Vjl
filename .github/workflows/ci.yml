@@ -1,0 +1,131 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Also run the whole test suite with Mathlib's build cache
+        type: boolean
+        default: false
+      container:
+        description: Also build the container image and verify an example in it
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: shellcheck -x -s sh -P SCRIPTDIR bin/vjl scripts/install.sh scripts/doctor.sh
+      - name: Version numbers agree
+        run: |
+          a=$(sed -n 's/^version *= *"\(.*\)"/\1/p' compiler/Project.toml)
+          b=$(sed -n 's/^version *= *"\(.*\)"/\1/p' lakefile.toml)
+          test "$a" = "$b" || { echo "compiler/Project.toml has $a, lakefile.toml has $b"; exit 1; }
+
+  receipt:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: '1.13.4'
+      - uses: julia-actions/cache@v2
+      - uses: actions/cache@v4
+        with:
+          path: ~/.elan
+          key: elan-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain') }}
+      - uses: actions/cache@v4
+        with:
+          path: .lake/build
+          key: lake-build-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ hashFiles('lean/**') }}
+          restore-keys: lake-build-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-
+      - name: Install without Mathlib's cache
+        run: scripts/install.sh --install-elan --no-mathlib-cache --smoke none
+      - run: echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: The Lean library receipt matches lean/Vjl and the Lake build
+        run: julia --project=compiler test/lean_library.jl
+
+  fast:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sandbox prerequisites
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: '1.13.4'
+      - uses: julia-actions/cache@v2
+      - uses: actions/cache@v4
+        with:
+          path: ~/.elan
+          key: elan-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain') }}
+      - uses: actions/cache@v4
+        with:
+          path: .lake/build
+          key: lake-build-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ hashFiles('lean/**') }}
+          restore-keys: lake-build-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-
+      - name: Install
+        run: scripts/install.sh --install-elan --no-mathlib-cache
+      - run: echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch modules for exact-real contract tests
+        run: lake exe cache get Mathlib.Analysis.SpecialFunctions.Gamma.Basic Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum
+      - run: bin/vjl doctor
+      - name: Tactics, contract translation, conformance
+        run: julia test/run.jl tactics contracts conformance
+      - name: Examples and must-reject cases
+        run: julia test/run.jl Abs Clamp Compositions Double Find Swap SumTo rejected/
+
+  full:
+    if: startsWith(github.ref, 'refs/tags/') || (github.event_name == 'workflow_dispatch' && inputs.full)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sandbox prerequisites
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: '1.13.4'
+      - uses: julia-actions/cache@v2
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.elan
+            ~/.cache/mathlib
+          key: lean-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}
+      - name: Install
+        run: scripts/install.sh --install-elan --with-nemo --with-hecke
+      - run: echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: bin/vjl doctor
+      - name: Whole test suite
+        run: julia test/run.jl --full
+
+  container:
+    if: github.event_name == 'workflow_dispatch' && inputs.container
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - run: podman build --build-arg MATHLIB_CACHE=0 --build-arg WITH_NEMO=0 -t vjl .
+      - run: podman run --rm --security-opt 'unmask=/proc/*' vjl doctor
+      - run: podman run --rm --security-opt 'unmask=/proc/*' vjl verify /opt/vjl/examples/basics/Abs.jl

@@ -1,0 +1,12 @@
+function shift_copy!(v::Vector{Int64})
+    @modifies v
+    @requires length(v) == 64
+    @ensures v[3] == v[1]
+    Base.Experimental.@aliasscope begin
+        s = Base.Experimental.Const(v)
+        @inbounds for i in 1:63
+            v[i + 1] = s[i]
+        end
+    end
+    return nothing
+end

@@ -1,0 +1,9 @@
+@spec function byte_at(d::Vector{UInt8}, i::Int64)
+    @requires 1 <= i <= length(d)
+    Int64(d[i])
+end
+
+function zero_outside(d::Vector{UInt8})
+    @ensures byte_at(d, 0) == 0
+    return 0
+end

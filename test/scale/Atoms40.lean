@@ -1,0 +1,14 @@
+import Gen.Atoms40
+import Vjl.Proof.Logic.Verify
+open Vjl Vjl.Logic
+
+namespace Atoms40
+
+vjl_spec spread
+
+vjl_program
+
+set_option maxHeartbeats 400000 in
+theorem verified : Claims := by vjl_verify
+
+end Atoms40

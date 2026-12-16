@@ -1,0 +1,11 @@
+@library function Base.cmp(a::ZZRingElem, b::ZZRingElem)::Int32
+    @ensures (result < 0) == (a < b) && (result == 0) == (a == b)
+end
+
+@library function Base.cmp(a::ZZRingElem, b::Int64)::Int64
+    @ensures (result < 0) == (a < b) && (result == 0) == (a == b)
+end
+
+@library function Base.cmp(a::ZZRingElem, b::UInt64)::Int64
+    @ensures (result < 0) == (a < b) && (result == 0) == (a == b)
+end

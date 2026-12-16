@@ -1,0 +1,99 @@
+#!/bin/sh
+self=$0
+while [ -h "$self" ]; do
+    dir=$(CDPATH='' cd -P -- "$(dirname -- "$self")" && pwd) || exit 2
+    link=$(readlink -- "$self") || exit 2
+    case $link in
+        /*) self=$link ;;
+        *) self=$dir/$link ;;
+    esac
+done
+root=$(CDPATH='' cd -P -- "$(dirname -- "$self")/.." && pwd) || exit 2
+
+case ${1-} in
+    --version | version)
+        printf 'vjl %s (%s)\n' \
+            "$(sed -n 's/^version *= *"\(.*\)"/\1/p' "$root/compiler/Project.toml")" \
+            "$(tr -d ' \n\r' < "$root/lean-toolchain")"
+        exit 0 ;;
+    doctor)
+        exec sh "$root/scripts/doctor.sh" ;;
+esac
+
+if ! command -v lake >/dev/null 2>&1 && [ -x "${ELAN_HOME:-$HOME/.elan}/bin/lake" ]; then
+    PATH=${ELAN_HOME:-$HOME/.elan}/bin:$PATH
+    export PATH
+fi
+
+if [ -z "${VJL_JULIA:-}" ] && ! command -v julia >/dev/null 2>&1 && [ -x "$HOME/.juliaup/bin/julia" ]; then
+    PATH=$HOME/.juliaup/bin:$PATH
+    export PATH
+fi
+
+julia=${VJL_JULIA:-julia}
+if [ -z "${VJL_JULIA:-}${JULIAUP_CHANNEL:-}" ] && command -v juliaup >/dev/null 2>&1; then
+    case $("$julia" --startup-file=no --version 2>/dev/null) in
+        *" 1.13."*) ;;
+        *)
+            for channel in 1.13.4 1.13; do
+                if JULIAUP_CHANNEL=$channel "$julia" --startup-file=no --version 2>/dev/null | grep -q ' 1\.13\.'; then
+                    JULIAUP_CHANNEL=$channel
+                    export JULIAUP_CHANNEL
+                    break
+                fi
+            done ;;
+    esac
+fi
+if ! command -v "$julia" >/dev/null 2>&1; then
+    echo "infrastructure-error: Julia ('$julia') was not found; install Julia 1.13.4 or set VJL_JULIA (see vjl doctor)" >&2
+    exit 2
+fi
+case ${1-} in
+    verify | check | gen)
+        if ! command -v lake >/dev/null 2>&1; then
+            echo "infrastructure-error: Lean ('lake') was not found; install elan or run scripts/install.sh (see vjl doctor)" >&2
+            exit 2
+        fi ;;
+esac
+
+stale() {
+    env=$1
+    shift
+    manifest=$env/Manifest-v1.13.toml
+    [ -f "$manifest" ] || manifest=$env/Manifest.toml
+    [ -f "$manifest" ] || return 0
+    for file in "$@"; do
+        [ "$file" -nt "$manifest" ] && return 0
+    done
+    return 1
+}
+
+refresh() {
+    env=$1
+    shift
+    if stale "$env" "$@"; then
+        "$julia" --project="$env" --startup-file=no -e 'using Pkg; Pkg.resolve(); Pkg.instantiate()' >&2 </dev/null || exit 2
+        for manifest in "$env/Manifest-v1.13.toml" "$env/Manifest.toml"; do
+            [ -f "$manifest" ] && touch "$manifest"
+        done
+    fi
+}
+
+refresh "$root/compiler" "$root/compiler/Project.toml" "$root/contracts/Project.toml"
+
+package=
+previous=
+for arg in "$@"; do
+    [ "$previous" = --package ] && package=$arg
+    previous=$arg
+done
+if [ -n "$package" ]; then
+    if [ ! -f "$package/Project.toml" ]; then
+        echo "infrastructure-error: $package has no Project.toml" >&2
+        exit 2
+    fi
+    JULIA_LOAD_PATH="@:$root/compiler:@stdlib"
+    export JULIA_LOAD_PATH
+    exec "$julia" --project="$package" --startup-file=no -e 'using VJL; exit(VJL.main(ARGS))' -- "$@"
+fi
+exec "$julia" --project="$root/compiler" --startup-file=no -e 'using VJL; exit(VJL.main(ARGS))' -- "$@"

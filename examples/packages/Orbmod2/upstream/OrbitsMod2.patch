@@ -1,0 +1,39 @@
+--- a/src/QuadForm/OrbitsMod2.jl
++++ b/src/QuadForm/OrbitsMod2.jl
+@@ -102,7 +102,7 @@
+     i += 1
+   end
+   y = @inbounds seen[i]
+-  v = (i - 1) << chunk_shift
++  v = T(i - 1) << chunk_shift
+   v += trailing_ones(y)
+   xnew = T(v)
+   @inbounds seen[Int(xnew >> chunk_shift) + 1] |= one(T) << (xnew & chunk_mask)
+@@ -137,6 +137,8 @@
+   default is `UInt64`.
+ - `gens`: a nonempty vector of square `n×n` matrices with entries interpreted modulo `2`.
+   All matrices must have the same size, and `n <= 8*sizeof(T)-1`.
++  Each generator must be invertible modulo two. A singular generator raises `ArgumentError`.
++  The visited bitset must fit in Julia's array address space.
+ 
+ # Output
+ Return a vector of pairs `(len, rep)` of type `Tuple{T, T}`.
+@@ -154,7 +156,9 @@
+   # Split the state space into word-sized chunks: `x >> chunk_shift` gives the
+   # chunk index in `seen`, and `x & chunk_mask` gives the bit position inside
+   # that chunk.
+-  seen = zeros(T, 1 << max(n - chunk_shift, 0))
++  chunks = UInt128(1) << max(n - chunk_shift, 0)
++  chunks <= typemax(Int) ÷ sizeof(T) || throw(ArgumentError("visited bitset exceeds addressable size"))
++  seen = zeros(T, Int(chunks))
+   todo = T[]
+   seen[1] = one(T)
+   seen_cnt = UInt128(1)
+@@ -167,6 +171,7 @@
+       x = pop!(todo)
+       @inbounds for i in 0:(ngens - 1)
+         y = _matact_mod2(packed, i * n + 1, x, n)
++        iszero(y) && throw(ArgumentError("generator is singular modulo 2"))
+         if _is_new_mod2!(y, seen, chunk_shift, chunk_mask)
+           push!(todo, y)
+           seen_cnt += 1

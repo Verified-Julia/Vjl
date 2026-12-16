@@ -1,0 +1,13 @@
+name = "VJLLanguageServer"
+uuid = "8a3f6b52-1c4e-4d7a-9e2b-5f0c3d1a7b64"
+version = "0.1.0"
+
+[deps]
+Sockets = "6462fe0b-24de-5631-8697-dd941f90decc"
+VJL = "5d2b8f0e-7c1a-4f3b-9a44-0b6f1c2d3e4f"
+
+[sources]
+VJL = {path = "../compiler"}
+
+[compat]
+julia = "1.13"

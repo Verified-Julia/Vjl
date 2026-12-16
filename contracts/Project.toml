@@ -1,0 +1,6 @@
+name = "VJLContracts"
+uuid = "b522032a-a50e-49fe-90c9-ff972acb8213"
+version = "0.1.0"
+
+[compat]
+julia = "1.13"

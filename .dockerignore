@@ -1,0 +1,10 @@
+.git
+.github
+.lake
+.claude
+attic
+docs
+notes
+test/perf.tsv
+Containerfile
+.dockerignore
