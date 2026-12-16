@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 import Mathlib.Data.Finset.Card
 import Mathlib.Data.Fintype.Basic
 import Mathlib.Data.Fintype.Card

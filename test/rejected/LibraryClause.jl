@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 identity_value(x::Int64) = x
 
 @library function identity_value(x::Int64)::Int64

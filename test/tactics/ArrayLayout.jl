@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function caught_large_array(n::Int64)
     @requires n > div(typemax(Int64), 16)
     @ensures result

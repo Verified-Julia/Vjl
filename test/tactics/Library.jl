@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 @library function Base.isqrt(x::Int64)::Int64
     @requires x >= 0
     @ensures result >= 0 && result * result <= x && x < (result + 1) * (result + 1)

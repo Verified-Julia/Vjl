@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup

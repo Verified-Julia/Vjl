@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 namespace Vjl.ReducedResidues
 
 theorem fmod_of_shift (a r n k : Int) (nonnegative : 0 ≤ r) (reduced : r < n) (shift : a = r + n * k) :

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function fixed_limit(x::T) where {T <: Unsigned}
     @ensures result == typemax(T)
     return UInt64(65535)

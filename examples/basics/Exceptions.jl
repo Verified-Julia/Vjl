@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function first_failure(v::Vector{Int64}, i::Int64, b::Int64, key::UInt8)
     @requires i > typemin(Int64)
     @ensures result == -1 || result == (1 <= i <= length(v) ? Int64(key) : -i)

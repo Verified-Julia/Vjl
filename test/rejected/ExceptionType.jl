@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function missing_as_bounds(key::UInt8)
     @ensures result == 1
     d = Dict{UInt8,Int64}()

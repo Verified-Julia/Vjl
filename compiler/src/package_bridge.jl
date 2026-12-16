@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 bridged_type(@nospecialize(T)) =
     T === Bool || T === Nothing || T === BigInt || T === Float64 || isfixed(T) ||
     (T isa DataType && T <: Vector && bridged_type(eltype(T))) ||

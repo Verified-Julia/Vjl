@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function double(n::Int64)
     @requires 0 <= n < 2^62
     @ensures result == 2n

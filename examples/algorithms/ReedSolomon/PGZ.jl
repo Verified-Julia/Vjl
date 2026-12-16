@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function rs_pivot_row(matrix::Vector{UInt8}, n::Int64, col::Int64)
     width = n + 1
     row = col

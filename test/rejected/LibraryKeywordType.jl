@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 flag_value(x::Int64; flag) = flag isa Bool ? x : -1
 
 @library function flag_value(x::Int64; flag::Bool)::Int64

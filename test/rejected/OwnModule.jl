@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function f(x::Int64)
     @ensures result == 7
     m = @__MODULE__

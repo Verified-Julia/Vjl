@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 @library function Base.isqrt(a::ZZRingElem)::ZZRingElem
     @requires a >= 0
     @ensures result >= 0 && result * result <= a < (result + 1) * (result + 1)

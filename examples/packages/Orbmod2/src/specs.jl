@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 const ORBIT_PAIR_CAPACITY = big(545222025168310964)
 const ORBIT_STACK_CAPACITY = big(1058375744679798471)
 

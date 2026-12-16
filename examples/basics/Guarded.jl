@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 scaled(x::Int64; by::Int64 = 2) = x * by
 total(xs::Int64...) = xs[1] + xs[2] + xs[3]
 

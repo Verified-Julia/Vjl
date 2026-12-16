@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 using SHA
 
 const PRIMITIVE_SOURCE_COMMIT = "c1ac32ab73354bbe9bb767f91e0a2b857141fe70"

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 include("../contracts/Nemo/ZZRingElem.jl")
 include("../contracts/Nemo/ZZRingElemDivrem.jl")
 import Nemo: tdivrem, is_zero

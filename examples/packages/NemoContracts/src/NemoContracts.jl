@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 """
 Library contracts for Nemo, from `examples/contracts/Nemo`. Every contract here is an assumption; its
 Lean laws are in `vjl/`, which links to `proofs/Nemo`.

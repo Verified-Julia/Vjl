@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function syntax_of(s::Server, doc::Document)
     cached = Base.@lock s.lock get(s.syntax, doc.uri, nothing)
     cached !== nothing && cached[1] == doc.version && return cached[2]

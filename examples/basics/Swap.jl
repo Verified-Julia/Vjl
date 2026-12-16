@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function swap!(v::Vector{Int64}, i::Int64, j::Int64)
     @modifies v
     @requires 1 <= i <= length(v) && 1 <= j <= length(v)

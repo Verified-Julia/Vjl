@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 band(a::Int64, b::Int64) = a & b
 bor(a::Int64, b::Int64) = a | b
 bxor(a::Int64, b::Int64) = a ⊻ b

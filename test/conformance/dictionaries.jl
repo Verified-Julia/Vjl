@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function updated(k::K, q::K, v::V, w::V) where {K,V}
     d = Dict{K,V}()
     initial = (length(d), haskey(d, k), get(d, k, w))

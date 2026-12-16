@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 using Test
 
 const ROOT = normpath(joinpath(@__DIR__, ".."))
@@ -77,7 +80,7 @@ const COMBINAT, TOURNAMENT = copy_packages(joinpath(WORK, "good"))
     @test occursin("verified: VjlFixture.Inner.sumto(::Int64)", text)
     @test occursin("verified: VjlFixture.double(::Int32)", text)
     @test occursin("assuming 2 library contracts:", text)
-    @test occursin(r"VjlFixture.scale\(::Int64\) +src/program.jl:20", text)
+    @test occursin(r"VjlFixture.scale\(::Int64\) +src/program.jl:23", text)
 end
 
 @testset "precompiled packages" begin
@@ -193,7 +196,7 @@ end
     @test occursin("this process calls the method at", text)
     edit(joinpath(COMBINAT, "src", "search.jl"), "How many elements", "The number of elements")
     code, text = julia_in(TOURNAMENT, "using VJLContracts, Tournament; foreach(println, VJLContracts.check_environment(Tournament))")
-    @test occursin("Combinat/src/search.jl:6, and that file has changed since it was verified", text)
+    @test occursin("Combinat/src/search.jl:9, and that file has changed since it was verified", text)
 end
 
 @testset "instances from the precompile workload and a script" begin
@@ -262,7 +265,7 @@ end
         @test code == 0 || println(text)
         @test occursin("verified: ZZUnits.unit_inverse(::Nemo.ZZRingElem)", text)
         assumed = report_section(text, "assuming 4 library contracts")
-        @test occursin(r"cmp\(::Nemo.ZZRingElem, ::Int64\) +\S*examples/contracts/Nemo/ZZRingElemComparison.jl:5", assumed)
+        @test occursin(r"cmp\(::Nemo.ZZRingElem, ::Int64\) +\S*examples/contracts/Nemo/ZZRingElemComparison.jl:8", assumed)
         @test !occursin("relying on", text)
     end
 end

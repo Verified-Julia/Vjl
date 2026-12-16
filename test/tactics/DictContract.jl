@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function lookup_or(d::Dict{Int16,Int32}, key::Int16, fallback::Int32)
     @ensures result == get(d, key, fallback)
     return get(d, key, fallback)

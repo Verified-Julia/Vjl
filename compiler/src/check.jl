@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 const MESSAGE_HEAD = r"^(.+?):(\d+):(\d+): (error|warning|info)(?:\([^)\n]*\))?: "
 const CASE_HEAD = r"^\s*(?:·\s*)?case'?\s+(«[^»]*»|[^\s=|«]+)"
 const DECLARATION_HEAD = r"^(?:@\[[^\]]*\]\s*)?(?:(?:private|protected|noncomputable|partial|nonrec|unsafe)\s+)*(theorem|lemma|def|abbrev|instance|example|structure|inductive|class|opaque|axiom|vjl_[a-z_]+)(?:\s+(«[^»]*»|[^\s:({\[]+))?"

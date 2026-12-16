@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function test(b::Bool)
     @ensures result == true
     x = b ? Int64[] : UInt64[]

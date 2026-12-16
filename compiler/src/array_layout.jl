@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function array_element_bytes(@nospecialize(T))
     stride = Base.invoke_in_typeinf_world(Base.elsize, Vector{T})
     return stride + Base.invoke_in_typeinf_world(Base.isbitsunion, T)

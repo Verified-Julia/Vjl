@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 @spec function floored_gcd(a::BigInt, b::BigInt)
     @decreases abs(b)
     return b == 0 ? abs(a) : floored_gcd(b, mod(a, b))

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 select_value(x::Int64; select::Union{Bool,Int64}, alternative::Int64) =
     select isa Bool ? (select ? alternative : x) : select
 

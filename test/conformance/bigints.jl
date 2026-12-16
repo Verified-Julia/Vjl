@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 add(a::BigInt, b::BigInt) = a + b
 sub(a::BigInt, b::BigInt) = a - b
 mul(a::BigInt, b::BigInt) = a * b

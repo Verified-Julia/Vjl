@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function overallocation_count(capacity::Int128)
     bits = 128 - leading_zeros(capacity)
     return capacity + 3 * (Int128(1) << (7 * bits ÷ 8)) + capacity ÷ 8

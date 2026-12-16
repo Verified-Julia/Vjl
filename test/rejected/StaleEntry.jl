@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function stale_entry!(v::Vector{Int64})
     @modifies v
     @requires 1 <= length(v) <= 100 && v[1] == 0

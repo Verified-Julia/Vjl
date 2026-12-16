@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function checked_slice(v::Vector{Int64})
     @ensures result >= 0
     try

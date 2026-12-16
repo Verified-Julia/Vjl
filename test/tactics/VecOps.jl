@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function zeros_len(n::Int64)
     @requires 0 <= n && n <= 1000
     @ensures result == n

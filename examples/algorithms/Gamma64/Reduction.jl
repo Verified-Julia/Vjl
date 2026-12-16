@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function gamma_product(start::BigInt, step::BigInt, n::Int64)
     j = 0
     product = big(1)

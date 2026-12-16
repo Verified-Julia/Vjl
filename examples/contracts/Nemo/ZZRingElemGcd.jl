@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 @spec function zz_gcd_steps(a::BigInt, b::BigInt, steps::BigInt)
     @decreases steps
     return b == 0 || steps <= 0 ? a : zz_gcd_steps(b, mod(a, b), steps - 1)

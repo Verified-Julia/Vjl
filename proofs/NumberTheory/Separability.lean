@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 import NumberTheory.DivisionPolynomials
 import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Degree
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure

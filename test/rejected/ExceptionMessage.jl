@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function error_message(n::Int64)
     @ensures result == (n > 0 ? 1 : 2)
     try

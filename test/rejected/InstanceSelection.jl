@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function identity_word(x::T) where {T <: Unsigned}
     @ensures result == x
     return x

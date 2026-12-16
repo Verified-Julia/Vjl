@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function rs_error_positions(n::Int64, locator::Vector{UInt8})
     positions = Int64[]
     point = 0x01

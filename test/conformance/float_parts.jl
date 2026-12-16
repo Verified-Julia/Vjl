@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 parts(x::Float64) = Base.decompose(x)
 from_bits(x::UInt64) = reinterpret(Float64, x)
 from_int(x::Int64) = Float64(x)

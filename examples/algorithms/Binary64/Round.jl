@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function round_binary64(num::BigInt, den::BigInt)
     @requires den > 0
     @ensures !isnan(result)

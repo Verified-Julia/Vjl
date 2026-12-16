@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function adopt_storage!(dest::Vector{Int64}, source::Vector{Int64})
     setfield!(dest, :ref, source.ref)
     return nothing

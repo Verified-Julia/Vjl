@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 struct Marker end
 
 Base.add_sum(a::Union{Int64,Marker}, b::Int64) = 0

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 mutable struct Lazy
     n::Int64
     cache::Vector{Int64}

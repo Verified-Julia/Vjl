@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function slice_length_or(v::Vector{Int64}, first::Int64, last::Int64)
     @ensures result == -1 || result == (last < first ? 0 : (1 <= first && last <= length(v) ? last - first + 1 : -1))
     try

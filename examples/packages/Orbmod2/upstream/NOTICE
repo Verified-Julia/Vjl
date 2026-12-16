@@ -1,0 +1,11 @@
+Not AGPL-3.0. The files in this directory are copies of Hecke.jl at commit
+221d6cb4b09b4a09ec470704a9d5ad808402991f (see ../README.md). Hecke.jl is licensed under the
+BSD 2-Clause License unless a file says otherwise.
+
+OrbitsMod2.jl is an unmodified excerpt. Its own notice at the top, copyright Simon Brandhorst,
+Gaëtan Chenevier and Olivier Taïbi, is a permissive license and governs this file.
+
+OrbitsMod2.patch is a diff against Hecke.jl's src/QuadForm/OrbitsMod2.jl. Its context lines are
+Hecke.jl code under the BSD 2-Clause License.
+
+The derived file ../src/Algorithm.jl carries this notice too.

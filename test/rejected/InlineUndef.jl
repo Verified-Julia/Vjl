@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function caught_inline_bits(n::Int64)
     @requires n == 1
     @ensures result

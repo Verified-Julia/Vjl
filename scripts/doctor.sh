@@ -1,4 +1,7 @@
 #!/bin/sh
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 set -u
 here=$(CDPATH='' cd -P -- "$(dirname -- "$0")" && pwd) || exit 2
 . "$here/common.sh"

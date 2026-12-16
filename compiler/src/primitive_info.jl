@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 Base.@kwdef struct PrimitiveInfo
     guard::Union{Nothing,Symbol} = nothing
     typed_guard::Bool = false

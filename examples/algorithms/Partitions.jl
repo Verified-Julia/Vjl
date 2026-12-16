@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 const MAX_LENGTH = div(typemax(Int64) - 2, 8)
 
 @spec occurrences(p::Vector{Int64}, x::Int64) = count(y -> y == x, p)

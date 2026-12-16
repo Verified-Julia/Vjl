@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 include("ReedSolomon/Field.jl")
 include("ReedSolomon/Code.jl")
 include("ReedSolomon/Polynomial.jl")

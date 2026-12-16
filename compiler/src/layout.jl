@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function keep_at(lw::Lowering, i)
     keep = falses(lw.fn.nvars)
     for v in lw.live_in[i]

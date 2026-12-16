@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function sample(v::Vector{Int64}, n::Int64, b::BigInt)
     @requires 0 <= n <= length(v) && length(v) + n <= typemax(Int64)
     @modifies v

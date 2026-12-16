@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 @spec orb_marked(seen::Vector{UInt64}, z::BigInt) = bit(seen[1 + div(z, 64)], mod(z, 64)) == 1
 
 @spec orb_inserts(before::Vector{UInt64}, after::Vector{UInt64}, x::BigInt) =

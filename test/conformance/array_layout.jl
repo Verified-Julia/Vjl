@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 layout_zeros(n::Int64) = length(zeros(UInt64, n))
 layout_junk(n::Int64) = length(Vector{UInt16}(undef, n))
 layout_refs(n::Int64) = length(Vector{String}(undef, n))

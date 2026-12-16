@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function simd_harmonic(n::Int64)
     @requires 1 <= n <= 4
     @ensures result > 0.0

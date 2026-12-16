@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 @spec is_prime(p::Int64) = p >= 2 && all(d -> mod(p, d) != 0, 2:p-1)
 
 @spec rhs(x::Int64, a::Int64, b::Int64, p::Int64) = mod(x ^ 3 + a * x + b, p)

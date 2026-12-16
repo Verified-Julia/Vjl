@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 import Gen.Names
 import Vjl.Proof.Logic.Verify
 open Vjl Vjl.Logic
@@ -81,7 +86,7 @@ pre : useswap.requires a b
 x y : Int
 swap2_post₁ : x = b
 swap2_post₂ : y = a
-⊢ Obl Kind.overflow "useswap.entry.overflow.add(1,1)@L77" (IntTy.i64.InRange (↑1 + 1))
+⊢ Obl Kind.overflow "useswap.entry.overflow.add(1,1)@L80" (IntTy.i64.InRange (↑1 + 1))
 case «useswap.entry.overflow.add(2,1)».«useswap.entry.overflow.2»
 a b : Int
 a_range : IntTy.i64.InRange a
@@ -90,7 +95,7 @@ pre : useswap.requires a b
 x y : Int
 swap2_post₁ : x = b
 swap2_post₂ : y = a
-⊢ Obl Kind.overflow "useswap.entry.overflow.add(2,1)@L77" (IntTy.i64.InRange (↑2 + 1))
+⊢ Obl Kind.overflow "useswap.entry.overflow.add(2,1)@L80" (IntTy.i64.InRange (↑2 + 1))
 case «useswap.entry.overflow.sub(y,x)».«useswap.entry.overflow.3»
 a b : Int
 a_range : IntTy.i64.InRange a
@@ -99,7 +104,7 @@ pre : useswap.requires a b
 x y : Int
 swap2_post₁ : x = b
 swap2_post₂ : y = a
-⊢ Obl Kind.overflow "useswap.entry.overflow.sub(y,x)@L78" (IntTy.i64.InRange (y - x))
+⊢ Obl Kind.overflow "useswap.entry.overflow.sub(y,x)@L81" (IntTy.i64.InRange (y - x))
 case «useswap.entry.post.sub(y,x)».«useswap.entry.post»
 a b : Int
 a_range : IntTy.i64.InRange a
@@ -133,7 +138,7 @@ inv₂ : v.length = old_v.length
 inv₃ : lim = ↑v.length
 a✝¹ : i ≤ n
 a✝ : i ≤ lim
-⊢ Obl Kind.bounds "bump!.loop1.bounds.v[i]@L47" (1 ≤ i ∧ i ≤ ↑v.length)
+⊢ Obl Kind.bounds "bump!.loop1.bounds.v[i]@L50" (1 ≤ i ∧ i ≤ ↑v.length)
 case «bump!.loop1.overflow.add(i)».«bump!.loop1.overflow»
 old_v : List Int
 n : Int
@@ -153,7 +158,7 @@ inv₂ : v.length = old_v.length
 inv₃ : lim = ↑v.length
 a✝¹ : i ≤ n
 a✝ : i ≤ lim
-⊢ Obl Kind.overflow "bump!.loop1.overflow.add(i)@L49" (IntTy.i64.InRange (i + 1))
+⊢ Obl Kind.overflow "bump!.loop1.overflow.add(i)@L52" (IntTy.i64.InRange (i + 1))
 case «bump!.loop1.inv.loop1»
 old_v : List Int
 n : Int
@@ -213,7 +218,7 @@ inv₂ : v.length = old_v.length
 inv₃ : lim = ↑v.length
 a✝¹ : i ≤ n
 a✝ : ¬i ≤ lim
-⊢ Obl Kind.overflow "bump!.loop1.overflow.add(i).2@L49" (IntTy.i64.InRange (i + 1))
+⊢ Obl Kind.overflow "bump!.loop1.overflow.add(i).2@L52" (IntTy.i64.InRange (i + 1))
 case «bump!.loop1.inv.loop1.2»
 old_v : List Int
 n : Int
@@ -303,7 +308,7 @@ example : bump!.loop1.Obligations := by
         unless (← VC.findCase? gs (.mkSimple n)) == some g do throwError "case «{n}» selects another goal"
   case «bump!.loop1.bounds.v[i]» => exact ⟨inv₁, by lia⟩
   case «bump!.loop1.overflow.2» =>
-    guard_target =ₛ Obl .overflow "bump!.loop1.overflow.add(i).2@L49" (IntTy.i64.InRange (i + 1))
+    guard_target =ₛ Obl .overflow "bump!.loop1.overflow.add(i).2@L52" (IntTy.i64.InRange (i + 1))
     vjl_close2
   all_goals (vjl_unfold <;> vjl_close2)
 

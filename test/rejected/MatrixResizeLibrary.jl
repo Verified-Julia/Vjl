@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function update_buffer!(v::Vector{Int64})
     push!(v, 9)
     return nothing

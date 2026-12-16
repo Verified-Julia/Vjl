@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 @spec function climb(n::Int64)
     @decreases n
     return n <= 0 ? 0 : climb(n + 1)

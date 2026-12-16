@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 const FrequencyTicket = Tuple{Int64,Int64,BigInt,BigInt}
 const FREQUENCY_TICKET_CAPACITY = 281508828294521375
 

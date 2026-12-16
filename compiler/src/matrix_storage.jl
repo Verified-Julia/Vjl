@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function record_matrix_access!(lw, kind, element, raw, name)
     push!(lw.fn.storage.matrix_accesses, StorageAccess(kind, element, raw, name, lw.current))
 end

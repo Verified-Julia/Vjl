@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 import Gamma64.Reduction
 import Binary64.Round.Model
 import Binary64.IntegerRatio

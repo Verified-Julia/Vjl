@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 using VJLContracts: VJLContracts, Annotation, Registry, Declaration, Unsupported, VjlReal, closedinterval, Spec
 using VJLContracts: @requires, @ensures, @invariant, @decreases, @modifies, @spec, @library, @model, @instance
 

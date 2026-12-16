@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function unwritten_slot(n::Int64)
     @requires 2 <= n <= 10
     @ensures result == 0

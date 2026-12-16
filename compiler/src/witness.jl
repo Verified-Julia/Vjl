@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 module Exact
 add(a::Integer, b::Integer) = big(a) + big(b)
 sub(a::Integer, b::Integer) = big(a) - big(b)

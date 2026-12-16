@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 @spec function fact_spec(n::BigInt)
     @decreases n
     return n <= 0 ? big(1) : n * fact_spec(n - 1)

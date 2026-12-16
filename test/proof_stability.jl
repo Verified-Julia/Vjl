@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 const ROOT = normpath(joinpath(@__DIR__, ".."))
 const SOURCE = joinpath(ROOT, "examples", "algorithms", "SchreierSims.jl")
 const PROOF = joinpath(ROOT, "examples", "algorithms", "SchreierSims.lean")

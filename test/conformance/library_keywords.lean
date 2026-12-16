@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 def testExt0 : Library := fun _ => fun
   | [.int .i64 original, .bool useAlternative, .int .i64 alternative], h =>
     .ok (.int .i64 (if useAlternative then alternative else original)) h

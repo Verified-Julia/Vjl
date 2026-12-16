@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 global var"#exception"::Matrix{Int64} = fill(Int64(0), 1, 1)
 
 function shrink_with_global_matrix!(v::Vector{Int64})

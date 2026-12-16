@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function read_after_write!(a::Vector{Int64}, b::Vector{Int64}, x::Int64)
     @requires length(a) == 2 && length(b) == 3
     @modifies a

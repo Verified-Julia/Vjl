@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 include(joinpath(@__DIR__, "..", "tactics", "LibraryKeywords.jl"))
 
 const CASES = [(choose, (x, y, selected)) for x in Int64[typemin(Int64), 0, 7],

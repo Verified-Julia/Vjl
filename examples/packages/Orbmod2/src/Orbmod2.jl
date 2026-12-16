@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 """
 Hecke's orbits of square integer matrices on binary row vectors, with their VJL contracts.
 The Nemo methods it calls are assumed through the library contracts of `NemoContracts`.

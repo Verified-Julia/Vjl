@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function half(n::Int64)
     @ensures result == n ÷ 2
     return n ÷ 2

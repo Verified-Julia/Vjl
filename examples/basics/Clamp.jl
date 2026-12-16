@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function smaller(a::Int64, b::Int64)
     @ensures result <= a && result <= b && (result == a || result == b)
     return a < b ? a : b

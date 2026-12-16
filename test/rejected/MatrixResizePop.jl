@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 remove_last!(v::Vector{Int64}) = pop!(v)
 
 function shrink_with_matrix!(a::Matrix{Int64}, v::Vector{Int64})

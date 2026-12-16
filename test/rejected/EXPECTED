@@ -8,7 +8,7 @@ Axiom: the proof depends on the axiom Axiom.cheat
 BaseException: pisa2.entry.post
 BigIntIdentity: the builtin call ===(BigInt, BigInt)
 BoundscheckConversion: @boundscheck under @inbounds
-BoundscheckElided: BoundscheckElided.jl:9, calling checked_flag(::Int64)
+BoundscheckElided: BoundscheckElided.jl:12, calling checked_flag(::Int64)
 Captured: echo.entry.post(1)
 CaughtValue: lookup.entry.post(7)
 Circular: the kernel rejected the proof

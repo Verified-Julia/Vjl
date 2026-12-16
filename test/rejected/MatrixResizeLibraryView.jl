@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 matrix_elements(a::Matrix{Int64}) = vec(a)
 
 @library function matrix_elements(a::Matrix{Int64})::Vector{Int64}

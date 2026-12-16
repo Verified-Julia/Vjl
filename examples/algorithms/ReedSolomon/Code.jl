@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 @spec function rs_eval_from(word::Vector{UInt8}, point::UInt8, i::Int64)
     @decreases length(word) - i + 1
     return i > length(word) ? 0x00 :

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function rs_error_evaluator(syndromes::Vector{UInt8}, locator::Vector{UInt8})
     evaluator = zeros(UInt8, length(syndromes))
     k = 0

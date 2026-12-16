@@ -1,3 +1,5 @@
+# Not AGPL-3.0: this file transcribes Oscar.jl pull request 6526, which is licensed under GPL-3.0-or-later. See upstream/NOTICE and ../README.md.
+
 function _sum_type(::Type{T}) where T
   isconcretetype(T) || return ZZRingElem
   W = promote_type(T, Int)

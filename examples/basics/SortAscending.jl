@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 @spec occurrences(xs::Vector{Int64}, x::Int64) = count(y -> y == x, xs)
 
 function sort_values!(v::Vector{Int64})

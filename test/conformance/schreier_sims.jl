@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function act(table::Vector{Int64}, point::Int64)::Int64
   return getindex(table, point)
 end

@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 import Mathlib.GroupTheory.Perm.Basic
 import Mathlib.Algebra.Group.Subgroup.Basic
 import Mathlib.Data.Fintype.Perm

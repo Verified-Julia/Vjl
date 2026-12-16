@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 @spec isperm_of(t::Vector{Int64}, n::Int64) =
     length(t) == n && all(x -> 1 <= x <= n, t) && all(i -> all(j -> i == j || t[i] != t[j], eachindex(t)), eachindex(t))
 

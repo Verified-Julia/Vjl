@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function stale_guard(x::Int64)
     @requires 0 <= x <= 100
     @ensures result <= 100

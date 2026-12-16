@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function recorded_sample_sizes(sizes::Vector{Int64}, samples::Vector{Float64})
     @requires length(sizes) < div(typemax(Int64) - 2, 8)
     @ensures result == [sizes; length(samples)]

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 matrix_shape(a) = size(a)
 matrix_dim(a, d) = size(a, d)
 matrix_len(a) = length(a)

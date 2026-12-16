@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 supports(ep, key) = ep !== nothing && ep.alive && (c = get(ep.capabilities, key, nothing); c !== nothing && c !== false)
 
 function downstream_task(s::Server, msg, key; timeout = nothing)

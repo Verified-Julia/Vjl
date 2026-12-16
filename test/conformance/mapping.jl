@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 plus_one(x::Int64) = x + 1
 increment_all(v::Vector{Int64}) = map(plus_one, v)
 shift_all(v::Vector{Int64}, delta::Int64) = map(x -> x - delta, v)

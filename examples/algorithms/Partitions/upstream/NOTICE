@@ -1,0 +1,5 @@
+Not AGPL-3.0. partitions.jl and types.jl are unmodified excerpts of Oscar.jl pull request 6526
+(head commit d51b8935e574c2b7cf46918006685f3cab021400, see ../README.md). Oscar.jl is licensed
+under GPL-3.0-or-later.
+
+The derived file ../Algorithm.jl transcribes this pull request and is marked the same way.

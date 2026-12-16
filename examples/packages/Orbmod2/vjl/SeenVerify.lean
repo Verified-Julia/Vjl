@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 import Orbmod2.SeenMark
 import Orbmod2.SeenScan
 import Orbmod2.SeenCheck

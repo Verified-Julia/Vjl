@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function failed_array(v::Vector{Int64}, i::Int64)
     @ensures result == (1 <= i <= length(v) ? 0 : 2)
     try

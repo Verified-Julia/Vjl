@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 const MATRIX_TAG = 6
 const MATRIX_HEADER_TAG = 7
 

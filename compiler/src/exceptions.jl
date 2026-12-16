@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 const EXCEPTION_TAGS = IdDict{Any,Int}(
     ErrorException => 2, BoundsError => 9, DivideError() => 10, KeyError => 11, InexactError => 12,
     DomainError => 13, ArgumentError => 14, UndefRefError() => 15,

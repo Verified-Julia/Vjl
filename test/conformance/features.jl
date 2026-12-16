@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 va(xs::Int64...) = xs[1] + length(xs)
 call_va(a::Int64) = va(a, 2, 3) + va(a)
 va_fixed(a::Int64, rest::Int64...) = a - rest[2]

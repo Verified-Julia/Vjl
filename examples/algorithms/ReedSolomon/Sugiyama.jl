@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function rs_sugiyama_locator(syndromes::Vector{UInt8})
     count = length(syndromes)
     radius = div(count, 2)

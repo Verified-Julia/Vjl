@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function divmod(a::Int64, b::Int64)
     @requires a >= 0 && b > 0
     @ensures a == result[1] * b + result[2] && 0 <= result[2] < b

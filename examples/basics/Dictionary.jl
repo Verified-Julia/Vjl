@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function dictionary_update(key::Int16, other::Int16, value::Int32, replacement::Int32)
     @ensures result[1] == replacement
     @ensures result[2] == value

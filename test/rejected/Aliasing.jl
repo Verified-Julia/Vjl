@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function first_of(a::Vector{Int64}, b::Vector{Int64})
     @modifies a
     @requires !isempty(a) && !isempty(b)

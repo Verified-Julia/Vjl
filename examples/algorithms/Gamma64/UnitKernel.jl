@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 const GAMMA_LOG_TWO_FIXED = Int128(0xb17217f7d1cf79abc9e3b398)
 const GAMMA_INV_E_NUMERATOR = 133877442384
 const GAMMA_INV_E_DENOMINATOR = 363916618873

@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 import Vjl.Proof.Logic.Sound.Control.Registers
 
 namespace Vjl.Logic

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function countdown(n::Int64, acc::Int64)
     @requires 0 <= n <= 1000 && 0 <= acc <= 1000
     @ensures result == old(acc) + old(n)

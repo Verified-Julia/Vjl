@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function stride_fill!(tab::Vector{Int64}, r::Int64, l::Int64, v::Int64)
     @modifies tab
     @requires 0 <= l <= 30 && 0 <= r < 2^l && length(tab) <= 2^40

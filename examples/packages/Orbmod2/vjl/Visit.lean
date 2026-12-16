@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 import Orbmod2.SearchState
 import Orbmod2.SeenSpec
 import Mathlib.Data.List.Basic

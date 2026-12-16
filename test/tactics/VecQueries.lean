@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 import Gen.VecQueries
 import Vjl.Proof.Logic.Verify
 open Vjl Vjl.Logic
@@ -39,7 +44,7 @@ v : List Int
 v_elems : ∀ (x : Int), x ∈ v → IntTy.i64.InRange x
 v_len : IntTy.i64.InRange ↑v.length
 pre : query_maximum.requires v
-⊢ Obl Kind.bounds "query_maximum.entry.bounds(v)@L55" (v ≠ [])
+⊢ Obl Kind.bounds "query_maximum.entry.bounds(v)@L58" (v ≠ [])
 case «query_maximum.entry.post(maximum)».«query_maximum.entry.post»
 v : List Int
 v_elems : ∀ (x : Int), x ∈ v → IntTy.i64.InRange x

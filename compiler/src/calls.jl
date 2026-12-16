@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function spread(lw::Lowering, arg)
     T = arg.T
     T isa DataType && T <: Tuple && isconcretetype(T) ||

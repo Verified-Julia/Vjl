@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 const VERSION_STRING = "0.1.0"
 
 const VJL_COMMANDS = ["vjl.evaluate", "vjl.addExample", "vjl.showGenerated", "vjl.verify", "vjl.check", "vjl.insertCases",

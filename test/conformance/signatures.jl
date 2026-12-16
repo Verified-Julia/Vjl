@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 relations(x, y) = (x < y, x <= y, x == y, x != y, x > y, x >= y)
 big_arithmetic(x, y) = (x + y, x - y, x * y, div(x, y), rem(x, y), fld(x, y), mod(x, y))
 

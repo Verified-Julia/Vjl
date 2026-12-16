@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 JULIA_VERSION=1.13.4
 JULIA_SHA256_x86_64=cf1658f13b91facccd57d41464d7125a0e48a1d24f49062d71532d04d4ec4130
 JULIA_SHA256_aarch64=d1814cb51e49a1ecd0c95ff0e4ac267ec5ddaba051f5eed2d866d55e40274de5

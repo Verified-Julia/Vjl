@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 import Gen.Orbmod2.Algorithm
 import Orbmod2.SearchState
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic

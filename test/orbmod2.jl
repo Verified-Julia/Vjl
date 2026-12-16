@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 using SHA, Test, Nemo, VJL
 
 const PACKAGE = joinpath(@__DIR__, "..", "examples", "packages", "Orbmod2")

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 const EXAMPLE_ROOT = joinpath(ROOT, "examples")
 
 example_groups() = [joinpath(EXAMPLE_ROOT, d) for d in sort(readdir(EXAMPLE_ROOT))

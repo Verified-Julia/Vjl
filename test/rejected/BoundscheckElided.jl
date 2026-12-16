@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 @inline function checked_flag(i::Int64)
     r = 0
     @boundscheck r = 1

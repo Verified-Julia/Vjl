@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 import SparseArrays
 
 function extend!(rows::Vector{Vector{BigInt}}, x::Vector{BigInt}, a::BigInt, n::Int64)

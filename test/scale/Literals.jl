@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function window(buf::Vector{UInt8}, n::Int64, m::Int64, p::Int64, q::Int64, r::UInt64)
     @requires 0 <= n <= length(buf) < 2^56 && 0 <= m < 2^40 && 0 <= p <= 10^15 &&
               -2^62 <= q <= 2^62 && n + m < 2^57 && r <= 0xffffffff00000000

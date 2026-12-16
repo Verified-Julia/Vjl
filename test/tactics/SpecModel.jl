@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 @spec function byte_total(d::Vector{UInt8}, n::Int64)
     @decreases n
     return n <= 0 ? 0 : byte_total(d, n - 1) + (n <= length(d) ? d[n] + 0 : 0)

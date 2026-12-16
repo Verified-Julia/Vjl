@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 include("../contracts/Nemo/ZZRingElem.jl")
 include("../contracts/Nemo/ZZRingElemComparison.jl")
 import Nemo: ZZModRing, ZZModRingElem, check_parent, modulus, data

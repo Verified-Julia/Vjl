@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function stamp!(a1::Vector{Int64}, a2::Vector{Int64}, a3::Vector{Int64}, a4::Vector{Int64},
                 a5::Vector{Int64}, a6::Vector{Int64}, a7::Vector{Int64}, a8::Vector{Int64},
                 a9::Vector{Int64}, a10::Vector{Int64}, a11::Vector{Int64}, a12::Vector{Int64},

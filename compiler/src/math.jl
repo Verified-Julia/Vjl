@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 real_arithmetic(ts...) = any(t -> t.T === VjlReal, ts)
 
 function real_term(env, op, args, T)

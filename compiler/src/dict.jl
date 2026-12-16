@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function lower_dict(lw, dict::DictOperation, args)
     operation, D = dict.kind, dict.dictionary
     op = primop(dict)

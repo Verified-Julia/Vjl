@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 add(a::Int64, b::Int64) = a + b
 sub(a::Int64, b::Int64) = a - b
 mul(a::Int64, b::Int64) = a * b

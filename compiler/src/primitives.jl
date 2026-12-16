@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 const INT_TYPES = IdDict{Any,String}(
     Int8 => "i8", Int16 => "i16", Int32 => "i32", Int64 => "i64", Int128 => "i128",
     UInt8 => "u8", UInt16 => "u16", UInt32 => "u32", UInt64 => "u64", UInt128 => "u128",

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function scrub!(v::Vector{Int64})
     @modifies v
     empty!(v)

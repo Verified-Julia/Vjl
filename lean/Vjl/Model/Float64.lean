@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 import Init.Data.Nat.Sqrt.Basic
 import Init.Data.Rat.Basic
 import Init.Data.UInt.Lemmas

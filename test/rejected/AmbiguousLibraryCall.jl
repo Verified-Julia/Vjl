@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 record_sample(x::Int64) = x
 
 @library function record_sample(sample::Int64)::Int64

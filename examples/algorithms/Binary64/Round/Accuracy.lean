@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 import Binary64.Round.Encoding
 import Vjl.Proof.Float64
 import Binary64.RoundingBound

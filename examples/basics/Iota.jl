@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function iota(n::Int64)
     @requires 0 <= n <= 1000
     @ensures length(result) == n && all(k -> result[k] == k, 1:n)

@@ -1,3 +1,5 @@
+# Not AGPL-3.0: this file is derived from upstream/OrbitsMod2.jl, a Hecke.jl file at commit 221d6cb4b09b4a09ec470704a9d5ad808402991f.
+# The notice below is that file's notice and governs the code derived from it. See upstream/NOTICE.
 # The function orbmod2 and dependencies were ported by and AI from the Pari/GP code of Gaëtan Chenevier and Olivier Taïbi, 2026:
 # https://olitb.net/pro/uni29/
 # The functionality to compute orbits and stabilizers of subspaces was added in cooperation with AI assistants (Glaude Opus 4.8, GPT 5.4), 2026.

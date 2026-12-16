@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 import Gen.Wrapping
 import Vjl.Proof.Logic.Verify
 open Vjl Vjl.Logic
@@ -32,7 +37,7 @@ info: case «checked_step.entry.overflow.mul(h)».«checked_step.entry.overflow�
 h : Int
 h_range : IntTy.i64.InRange h
 pre : checked_step.requires h
-⊢ Obl Kind.overflow "checked_step.entry.overflow.mul(h)@L9" (IntTy.i64.InRange (h * 3))
+⊢ Obl Kind.overflow "checked_step.entry.overflow.mul(h)@L12" (IntTy.i64.InRange (h * 3))
 case «checked_step.entry.post.mul(h)».«checked_step.entry.post»
 h : Int
 h_range : IntTy.i64.InRange h

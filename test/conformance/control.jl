@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function sum_range(a::Int64, b::Int64)
     s = big(0)
     for i in a:b

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function fnv_step(h::UInt64, b::UInt64)
     @ensures result == mod(xor(h, b) * 0x00000100000001b3, 2^64)
     return xor(h, b) * 0x00000100000001b3

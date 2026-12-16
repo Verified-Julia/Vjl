@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function publish_row!(rows::Vector{Vector{Int64}}, work::Vector{Int64})
     rows[1] = vec(reshape(work, length(work), 1))
     return nothing

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 Base.fld(a::Int64, b::Int64) = a - b
 
 function floor_half(a::Int64)

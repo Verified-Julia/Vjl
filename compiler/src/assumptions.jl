@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function library_uses!(found::Set{Int}, @nospecialize(x))
     if x isa PrimOp
         x.tag === :ext && push!(found, x.parameters[1])

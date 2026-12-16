@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function digest(v::Vector{Int64}, a::Int64, b::Int64, c::Int64)
     @requires 0 <= a < 2^40 && 0 <= b < 2^20 && 1 <= c < 2^20
     length(v) >= 50 || return 0

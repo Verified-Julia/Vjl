@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function pair_entry(i::Int64, j::Int64, x::Int64, y::Int64, lim::Int64, add::UInt64, cf::UInt64, lenf::UInt64,
                     dd::Vector{UInt64}, ee::Vector{Int64})
     @requires 0 <= i < 2048 && 0 <= j < 2048 && 0 <= x < 32 && 0 <= y < 32

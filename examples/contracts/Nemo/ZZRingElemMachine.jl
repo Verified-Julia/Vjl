@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 @library function Base.Int64(a::ZZRingElem)::Int64
     @requires typemin(Int64) <= a <= typemax(Int64)
     @ensures result == a

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 const RS_FIELD_REDUCTION = 0x1d
 
 @spec function rs_field_xtime(a::UInt8)

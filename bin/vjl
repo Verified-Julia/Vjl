@@ -1,4 +1,7 @@
 #!/bin/sh
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 self=$0
 while [ -h "$self" ]; do
     dir=$(CDPATH='' cd -P -- "$(dirname -- "$self")" && pwd) || exit 2

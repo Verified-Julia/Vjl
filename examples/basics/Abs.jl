@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 function absolute(x::Int64)
     @requires x != typemin(Int64)
     @ensures result >= 0 && (result == x || result == -x)

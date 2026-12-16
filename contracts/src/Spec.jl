@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kamila Szewczyk
+# SPDX-License-Identifier: AGPL-3.0-only
+
 module Spec
 
 export bit, lsb_bits, msb_bits, slice, bits, reverse_bits, popcount

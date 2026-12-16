@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Kamila Szewczyk
+SPDX-License-Identifier: AGPL-3.0-only
+-/
+
 namespace Vjl.Logic
 
 theorem fmod_two_eq (k : Int) : k.fmod 2 = k % 2 := Int.fmod_eq_emod_of_nonneg _ (by decide)
