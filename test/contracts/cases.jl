@@ -573,7 +573,7 @@ const EXPRS = Any[
     :(haskey(h, Int16(1))), :(haskey(h, x)), :(h[Int16(5)] == -7), :(h[Int16(x % 7)] > 0),
     :(get(h, Int16(x % 7), Int32(9)) == 9), :(length(h) == 3), :(isempty(h)), :(!isempty(h) || length(h) == 0),
     :(h[Int16(1)] + 1 > 10), :(dict_total(h) > 5),
-    :(popcount(x) == 3), :(else_scan(v, x, y % 5) == 2), :(else_scan(v, x, y % 5) == 3), :(length(eliminated(v, v, mod(x, 4))) < length(v)), :(eliminated(v, v, mod(x, 4)) == [0, 0]), :(low_nibble(x) == 3), :(rev_byte(x) > 0), :(popcount(x) > 0 || x == 0), :(issorted(v)), :(!issorted(v) || length(v) < 3),
+    :(popcount(x) == 3), :(else_scan(v, x, y % 5) == 2), :(else_scan(v, x, y % 5) == 3), :(length(eliminated(v, v, mod(x, 4))) < length(v)), :(eliminated(v, v, mod(x, 4)) == BigInt[0, 0]), :(low_nibble(x) == 3), :(rev_byte(x) > 0), :(popcount(x) > 0 || x == 0), :(issorted(v)), :(!issorted(v) || length(v) < 3),
 ]
 
 @spec function guarded_steps(n::Int64)
@@ -647,6 +647,10 @@ const EXPECTED = Dict{Any,Any}(
     :(y < 0 || x >> (y % 70) <= abs(x)) => :(y < 0 || (x >> (y % 70)) <= abs(big(x))),
     :(Point(x + y, y).x == x + y) => :(typemin(Int64) <= big(x) + y <= typemax(Int64) ? true : :undefined),
     :(Int64[x + y][1] == x + y) => :(typemin(Int64) <= big(x) + y <= typemax(Int64) ? true : :undefined),
+    :(length(eliminated(v, v, mod(x, 4))) < length(v)) =>
+        :(length(v) >= 2 && mod(x, 4) < 2 ? :undefined : !isempty(v)),
+    :(eliminated(v, v, mod(x, 4)) == BigInt[0, 0]) =>
+        :(length(v) >= 2 && mod(x, 4) < 2 ? :undefined : eliminated(v, v, mod(x, 4)) == [0, 0]),
     :(1 ^ (1-2) == 1) => QuoteNode(:undefined),
     :((-1)^(-1) == -1) => QuoteNode(:undefined),
     :(true || (-1)^(-1) == -1) => true,

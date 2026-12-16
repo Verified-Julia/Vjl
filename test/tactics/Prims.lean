@@ -102,7 +102,7 @@ example : sym .or [.lit false, .lit c] st = .ok (.lit c) st := rfl
 
 example : sym .boolEq [.prop .cond p, .prop .bounds p'] st = .ok (.prop .cond (p ↔ p')) st := rfl
 
-example : sym .boolEq [.lit true, .lit c] st = .ok (.lit (true == c)) st := rfl
+example : sym .boolEq [.lit true, .lit c] st = .ok (.lit c) st := rfl
 
 example : sym .boolEq [.lit true, .prop .cond p] st = .ok (.prop .cond (true = true ↔ p)) st := rfl
 

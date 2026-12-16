@@ -63,7 +63,7 @@ stale() {
     [ -f "$manifest" ] || manifest=$env/Manifest.toml
     [ -f "$manifest" ] || return 0
     for file in "$@"; do
-        [ "$file" -nt "$manifest" ] && return 0
+        [ -n "$(find -L "$file" -newer "$manifest" 2>/dev/null)" ] && return 0
     done
     return 1
 }
