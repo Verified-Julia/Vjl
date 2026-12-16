@@ -1,8 +1,8 @@
 # Working on VJL
 
 VJL turns Julia functions and their contracts into a Lean statement, `Claims`, and accepts
-a proof of it only after the Lean kernel replays it. Read [README.md](README.md) for how it
-is used and [TRUST.md](TRUST.md) for what a verdict means.
+a proof of it only after the Lean kernel replays it. Read [README.md](README.md) and `docs/` for how
+it is used and [TRUST.md](TRUST.md) for what a verdict means.
 
 A wrong `verified` verdict must never happen. Every other failure (a rejected correct
 proof, a slow check, an unsupported program) can be fixed later.

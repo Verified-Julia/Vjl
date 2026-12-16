@@ -79,11 +79,22 @@ function bullet_containing(lines, needle)
     return join(parts, " ")
 end
 
-function load_documentation(readme::String)
+function documentation_files(root::String)
+    files = [joinpath(root, "README.md")]
+    docs = joinpath(root, "docs")
+    isdir(docs) && append!(files, sort!(filter(endswith(".md"), readdir(docs; join = true))))
+    return filter(isfile, files)
+end
+
+function load_documentation(root::String)
     entries = Dict{String,Vector{DocEntry}}()
     kinds = Dict{String,String}()
-    isfile(readme) || return Documentation(entries, kinds)
-    lines = readlines(readme)
+    lines = String[]
+    for file in documentation_files(root)
+        append!(lines, readlines(file))
+        push!(lines, "")
+    end
+    isempty(lines) && return Documentation(entries, kinds)
     for (header, section) in (("| Annotation |", "Contracts"), ("| Declaration |", "Proof declarations"),
                               ("| Tactic |", "Tactics"), ("| Command |", "Command line"))
         for (cell, text) in table_rows(lines, header)
@@ -107,7 +118,7 @@ function load_documentation(readme::String)
             add_entry!(entries, m[1], "With `using VJL.Spec`: " * m[3] * ".", "Contract vocabulary")
         end
     end
-    reals = section_text(lines, "### Real numbers")
+    reals = section_text(lines, "## Real numbers")
     if !isempty(reals)
         paragraph = first(split(reals, "\n\n"))
         add_entry!(entries, "VjlReal(x)", replace(paragraph, '\n' => ' '), "Real numbers")

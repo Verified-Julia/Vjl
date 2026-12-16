@@ -43,7 +43,7 @@ end
 
 function Server(out::IO; worker = WorkerClient(default_worker_command()))
     return Server(out, ReentrantLock(), Dict{String,Document}(), nothing, nothing, worker,
-                  load_documentation(joinpath(ROOT, "README.md")), Dict{String,Any}(), Dict{String,Any}(),
+                  load_documentation(ROOT), Dict{String,Any}(), Dict{String,Any}(),
                   Dict{String,Tuple{Endpoint,Any}}(), Dict{Any,Tuple{Endpoint,Int}}(), 0, ReentrantLock(),
                   Dict{String,Dict{String,Any}}(), Dict{String,AnalysisState}(), Dict{String,Tuple{Int,JuliaFile}}(),
                   Dict{String,Any}(), Dict{String,Any}(), Dict{String,Task}(), Dict{String,Channel{Any}}(), Set{String}(), false, false)

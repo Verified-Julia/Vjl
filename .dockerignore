@@ -3,7 +3,6 @@
 .lake
 .claude
 attic
-docs
 notes
 test/perf.tsv
 Containerfile

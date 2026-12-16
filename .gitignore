@@ -1,6 +1,5 @@
 .lake/
 attic/
-docs/
 compiler/Manifest*.toml
 contracts/Manifest*.toml
 examples/packages/**/Manifest*.toml
