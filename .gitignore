@@ -9,6 +9,4 @@ examples/packages/**/Manifest*.toml
 *.zip
 *.pdf
 lsp/Manifest*.toml
-lsp/vscode/node_modules/
 examples/packages/*/vjl/receipt.tsv
-*.vsix

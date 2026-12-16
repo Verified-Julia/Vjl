@@ -579,33 +579,15 @@ scripts/install.sh --with-lsp --bin-dir ~/.local/bin     # vjl-lsp
 scripts/install.sh --with-julia-ls                       # and LanguageServer.jl, pinned
 ```
 
-The VS Code extension in `lsp/vscode` runs `bin/vjl-lsp` from the open folder or the
-nearest folder above it that contains one, or from `vjl.server.path`. When that checkout
-lacks Lean's packages, it asks once whether to install them and, if you agree, runs
-`scripts/install.sh --with-lsp` (or `--with-julia-ls`) in a terminal and restarts the
-server when it succeeds. **VJL: Set up** runs the same installation at any time. Until
-then the Lean features are off and `verify` and `check` report the missing packages. The
-launchers find Julia through juliaup and select its 1.13 channel when the default Julia
+The launchers find Julia through juliaup and select its 1.13 channel when the default Julia
 is another version, and they bring the checkout's Julia environments up to date when a
-`Project.toml` changes.
+`Project.toml` changes. Until the checkout has Lean's packages, the Lean features are off and
+`verify` and `check` report the missing packages.
 
-The extension keeps its state in the status bar. The VJL item spins while the server
-starts (the first start installs and precompiles VJL, which takes minutes), then shows
-which servers run; clicking it lists the VJL actions. Work in progress, such as verifying
-or evaluating `#>` lines, shows beside it. Opening a file with contracts shows each stage of
-its analysis there and in the code lens of each function, from starting the Julia worker
-through translating the contracts to Lean; the inferred types appear as inlay hints before
-the translation ends. After `verify` or `check` a second item shows
-the verdict, and a rejection opens the full report beside the editor. The server's log
-goes to the output channel *VJL Language Server*, which never opens by itself.
-
-The evaluation box is a web view that VS Code places between the lines of code through its
-proposed `editorInsets` API. VS Code offers proposed APIs only to extensions that a user
-allows on the command line or in `argv.json`; the extension enables the proposal for
-itself when it starts, which the VS Code versions it was tested on (up to 1.150) accept.
-Should a later version refuse, the first box asks whether to add
-`"enable-proposed-api": ["vjl.vjl"]` to `~/.vscode/argv.json`, which takes effect after VS
-Code restarts. For the same reason the extension cannot be published on the Marketplace.
+The VS Code extension is in a repository of its own,
+[Vjl-Vscode](https://github.com/Verified-Julia/Vjl-Vscode), whose README describes its
+installation, its status bar items and its evaluation box. It runs the `bin/vjl-lsp` of a
+checkout of this repository.
 
 | In a `.jl` file | |
 | --- | --- |
@@ -644,8 +626,7 @@ so when the generated module changed.
 
 Turn off the editor's own Julia and Lean servers. With `leanServer` set to `false`, an
 editor can keep its own Lean server, such as the infoview of the Lean extension for VS
-Code; the server then gives all of the above except the goals. `lsp/vscode` is a minimal VS
-Code extension: run `npm install` in it and install it from that directory. In Neovim 0.11:
+Code; the server then gives all of the above except the goals. In Neovim 0.11:
 
 ```lua
 vim.lsp.config('vjl', { cmd = { 'vjl-lsp' }, filetypes = { 'julia', 'lean' }, root_markers = { 'lakefile.toml' } })
