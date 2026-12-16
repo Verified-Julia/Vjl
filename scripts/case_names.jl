@@ -5,8 +5,8 @@ const ROOT = normpath(joinpath(@__DIR__, ".."))
 const VJL = joinpath(ROOT, "bin", "vjl")
 
 const USAGE = """
-usage: julia test/case_names.jl PROGRAM.jl PROOF.lean   rename the cases of a proof and its local modules
-       julia test/case_names.jl TACTICS.lean            rename the cases of a file run with `lake env lean`
+usage: julia scripts/case_names.jl PROGRAM.jl PROOF.lean   rename the cases of a proof and its local modules
+       julia scripts/case_names.jl TACTICS.lean            rename the cases of a file run with `lake env lean`
 
 Runs the proof with VJL_CASE_MAP set, so that every `case` that selects a goal by its
 position-numbered name records the goal's site name, then rewrites those `case` names.

@@ -167,10 +167,10 @@ mktempdir() do dir
           case «sum2.entry.overflow» => sorry
         end Renamed
         """)
-    run(pipeline(`$(Base.julia_cmd()) --startup-file=no $(joinpath(@__DIR__, "case_names.jl")) $jl $lean`; stdout = devnull))
+    run(pipeline(`$(Base.julia_cmd()) --startup-file=no $(joinpath(ROOT, "scripts", "case_names.jl")) $jl $lean`; stdout = devnull))
     occursin("case «sum2.entry.overflow.add(a,b)» => sorry", read(lean, String)) || error(read(lean, String))
 end
-println("test/case_names.jl renamed a case of a proof that check ran in the sandbox")
+println("scripts/case_names.jl renamed a case of a proof that check ran in the sandbox")
 
 mktempdir() do dir
     vjl = joinpath(ROOT, "bin", "vjl")

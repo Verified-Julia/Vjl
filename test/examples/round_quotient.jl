@@ -3,7 +3,7 @@
 
 using Nemo, Test, VJL
 
-include("../examples/Nemo/RoundQuotient.jl")
+include("../../examples/Nemo/RoundQuotient.jl")
 
 @testset "Nemo rounded integer quotient" begin
     @test which(round, (Type{ZZRingElem}, ZZRingElem, ZZRingElem)).module === Nemo

@@ -5,7 +5,7 @@ const ROOT = normpath(joinpath(@__DIR__, ".."))
 const VJL = joinpath(ROOT, "bin", "vjl")
 
 const USAGE = """
-usage: julia test/hyp_names.jl PROGRAM.jl PROOF.lean [--check] [--keep FILE | --reuse FILE]
+usage: julia scripts/hyp_names.jl PROGRAM.jl PROOF.lean [--check] [--keep FILE | --reuse FILE]
 
 Replaces the hypothesis fetches `have h : T := by with_reducible assumption` in a proof and
 its local modules by the names VJL gives the hypotheses they find. It checks the proof once

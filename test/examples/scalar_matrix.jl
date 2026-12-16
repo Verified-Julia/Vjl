@@ -3,7 +3,7 @@
 
 using Nemo, Test, VJL
 
-include("../examples/Nemo/ScalarMatrix.jl")
+include("../../examples/Nemo/ScalarMatrix.jl")
 
 encoded(m::ZZMatrix) = BigInt[nrows(m); ncols(m); [BigInt(m[i, j]) for i in 1:nrows(m) for j in 1:ncols(m)]]
 

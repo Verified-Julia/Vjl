@@ -5,7 +5,7 @@ using Nemo, Test, VJL
 
 const NEMO_FITS = Nemo.fits
 
-include("../examples/Nemo/IntegerFits.jl")
+include("../../examples/Nemo/IntegerFits.jl")
 
 @testset "Nemo fits on Julia integers" begin
     @test which(NEMO_FITS, (Type{Int8}, Int64)).module === Nemo

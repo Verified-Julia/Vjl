@@ -5,7 +5,7 @@ using Test, Random, VJL
 
 module CheckedRS
 using VJL
-include("../examples/algorithms/ReedSolomon.jl")
+include("../../examples/algorithms/ReedSolomon.jl")
 end
 
 function reference_mul(a::UInt8, b::UInt8)

@@ -18,8 +18,8 @@ base(P) = P.n
 parts(P) = P.k
 values(P) = P.v
 multiplicities(P) = P.mu
-include("../examples/algorithms/Partitions/upstream/types.jl")
-include("../examples/algorithms/Partitions/upstream/partitions.jl")
+include("../../examples/algorithms/Partitions/upstream/types.jl")
+include("../../examples/algorithms/Partitions/upstream/partitions.jl")
 Base.IteratorSize(::Type{<:PartitionsFixedNumPartsAndValues}) = Base.SizeUnknown()
 Base.eltype(::Type{PartitionsFixedNumPartsAndValues{T}}) where T = Partition{T}
 listed(n, k, v, mu) = [q.p for q in PartitionsFixedNumPartsAndValues(n, k, v, mu)]
@@ -27,7 +27,7 @@ end
 
 module CheckedPartitions
 using VJL
-include("../examples/algorithms/Partitions.jl")
+include("../../examples/algorithms/Partitions.jl")
 end
 
 contract_partition(p, n, k, v, mu) =

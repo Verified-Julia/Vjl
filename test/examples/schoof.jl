@@ -4,7 +4,7 @@
 using VJL
 using Test
 import Hecke
-include(joinpath(@__DIR__, "..", "examples", "algorithms", "Schoof.jl"))
+include(joinpath(@__DIR__, "..", "..", "examples", "algorithms", "Schoof.jl"))
 
 @testset "Hecke Schoof residues and reconstruction" begin
     for p in (5, 7, 11, 13), a in 0:p-1, b in 0:p-1
@@ -223,8 +223,8 @@ end
     @test sums > 0
 end
 
-include(joinpath(@__DIR__, "..", "examples", "contracts", "Hecke", "EllipticCurve.jl"))
-include(joinpath(@__DIR__, "..", "examples", "algorithms", "Schoof", "Integers.jl"))
+include(joinpath(@__DIR__, "..", "..", "examples", "contracts", "Hecke", "EllipticCurve.jl"))
+include(joinpath(@__DIR__, "..", "..", "examples", "algorithms", "Schoof", "Integers.jl"))
 
 @testset "Elliptic curve contracts" begin
     curves = 0

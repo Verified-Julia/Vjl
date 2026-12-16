@@ -3,7 +3,7 @@
 
 using Nemo, Test, VJL
 
-include("../examples/Nemo/FpFieldArithmetic.jl")
+include("../../examples/Nemo/FpFieldArithmetic.jl")
 
 @testset "Nemo prime field negation and equality" begin
     @test which(-, (fpFieldElem,)).module === Nemo

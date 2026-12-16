@@ -3,7 +3,7 @@
 
 using Nemo, Test, VJL
 
-include("../examples/Nemo/ExactQuotient.jl")
+include("../../examples/Nemo/ExactQuotient.jl")
 
 @testset "Nemo exact integer division" begin
     @test which(divexact, (ZZRingElem, ZZRingElem)).module === Nemo

@@ -3,7 +3,7 @@
 
 using Nemo, Test, VJL
 
-include("../examples/Nemo/Convolution.jl")
+include("../../examples/Nemo/Convolution.jl")
 
 @testset "Nemo coefficient storage and convolution" begin
     @test Base.IteratorSize(typeof(coefficients(last(polynomial_ring(ZZ, :x))))) == Base.HasLength()

@@ -5,7 +5,7 @@ using Nemo, Test, VJL
 
 const NEMO_CMPABS = Nemo.cmpabs
 
-include("../examples/Nemo/Cmpabs.jl")
+include("../../examples/Nemo/Cmpabs.jl")
 
 @testset "Nemo cmpabs on machine integers" begin
     @test which(NEMO_CMPABS, (Int, Int)).module === Nemo

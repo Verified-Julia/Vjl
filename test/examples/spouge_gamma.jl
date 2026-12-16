@@ -3,10 +3,10 @@
 
 using Test
 
-pushfirst!(LOAD_PATH, joinpath(@__DIR__, "..", "compiler"))
+pushfirst!(LOAD_PATH, joinpath(@__DIR__, "..", "..", "compiler"))
 using VJL: @spec, @requires, @ensures, VjlReal
 
-const SOURCE = joinpath(@__DIR__, "..", "examples", "algorithms", "SpougeGamma.jl")
+const SOURCE = joinpath(@__DIR__, "..", "..", "examples", "algorithms", "SpougeGamma.jl")
 include(SOURCE)
 
 function float_literals!(values, expr)
@@ -65,7 +65,7 @@ end
     end
 end
 
-include(joinpath(@__DIR__, "..", "examples", "algorithms", "Gamma64.jl"))
+include(joinpath(@__DIR__, "..", "..", "examples", "algorithms", "Gamma64.jl"))
 
 @testset "Fixed-point Gamma on [1,2]" begin
     setprecision(BigFloat, 1152) do

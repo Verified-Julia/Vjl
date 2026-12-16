@@ -3,9 +3,9 @@
 
 using Nemo, Test, VJL
 
-include("../examples/contracts/Nemo/ZZRingElem.jl")
+include("../../examples/contracts/Nemo/ZZRingElem.jl")
 for part in ("Machine", "Comparison", "Divrem", "Gcd", "Prime", "Sqrt")
-    include("../examples/contracts/Nemo/ZZRingElem$part.jl")
+    include("../../examples/contracts/Nemo/ZZRingElem$part.jl")
 end
 
 const BIG_SAMPLES = [big(0), big(1), big(-1), big(2), big(-2), big(3), big(7), big(-7), big(12), big(-12),

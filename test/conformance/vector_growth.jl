@@ -32,7 +32,7 @@ function grow_after_storing(x::Int64)
     return rows
 end
 
-include("../array_growth_fixture.jl")
+include("../fixtures/array_growth_fixture.jl")
 
 function grow_with_bulk(x::Int64)
     v = Int64[]

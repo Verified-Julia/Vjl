@@ -3,7 +3,7 @@
 
 using SHA, Test, Nemo, VJL
 
-const PACKAGE = joinpath(@__DIR__, "..", "examples", "packages", "Orbmod2")
+const PACKAGE = joinpath(@__DIR__, "..", "..", "examples", "packages", "Orbmod2")
 
 module OriginalOrbmod2
 using Nemo
@@ -13,7 +13,7 @@ end
 module CheckedOrbmod2
 using Nemo, VJL
 using VJL.Spec
-include(joinpath(@__DIR__, "..", "examples", "contracts", "Nemo", "ZZMatrix.jl"))
+include(joinpath(@__DIR__, "..", "..", "examples", "contracts", "Nemo", "ZZMatrix.jl"))
 for file in ("specs.jl", "Algorithm.jl", "BitsetContract.jl")
     include(joinpath(Main.PACKAGE, "src", file))
 end
@@ -78,7 +78,7 @@ end
     @test !CheckedOrbmod2.orbit_partition(generators, [pairs; pairs[end:end]])
 end
 
-const ROOT = normpath(joinpath(@__DIR__, ".."))
+const ROOT = normpath(joinpath(@__DIR__, "..", ".."))
 
 function package_copy(dest)
     contracts = "path = \"$(joinpath(ROOT, "contracts"))\""

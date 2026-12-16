@@ -126,7 +126,7 @@ end
 end
 
 @testset "an @invariant names the loop variable in scope where several share its name" begin
-    _, ctx = VJL.compile_file(joinpath(@__DIR__, "loop_scope_fixture.jl"))
+    _, ctx = VJL.compile_file(joinpath(@__DIR__, "fixtures", "loop_scope_fixture.jl"))
     texts = Dict(VJL.translate_cuts!(ctx))
     text = texts["count_twice.loop1"]
     @test occursin("(i = i_state)", text)
@@ -135,7 +135,7 @@ end
 end
 
 @testset "witness candidates that cannot be built or copied are skipped" begin
-    program, _ = VJL.compile_file(joinpath(@__DIR__, "witness_fixture.jl"))
+    program, _ = VJL.compile_file(joinpath(@__DIR__, "fixtures", "witness_fixture.jl"))
     @test occursin("def range_start.witness", program)
     @test !occursin("def opaque_count.witness", program)
     @test occursin("def opaque_count.Satisfiable", program)

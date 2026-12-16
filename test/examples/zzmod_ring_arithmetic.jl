@@ -3,7 +3,7 @@
 
 using Nemo, Test, VJL
 
-include("../examples/Nemo/ZZModRingArithmetic.jl")
+include("../../examples/Nemo/ZZModRingArithmetic.jl")
 
 @testset "Nemo residue ring arithmetic" begin
     for f in (+, -, ==)

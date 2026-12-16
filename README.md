@@ -273,7 +273,7 @@ the separately generated statement.
 
 | Path | Contents |
 | --- | --- |
-| `bin/vjl`, `scripts/` | Command line, installer, `doctor` |
+| `bin/vjl`, `scripts/` | Command line, installer, `doctor`, tools that rename cases and hypotheses in proofs |
 | `bin/vjl-lsp`, `lsp/` | Language server (untrusted) |
 | `contracts/` | `VJLContracts`, the annotations as a light package for verified packages |
 | `compiler/src/` | Julia to IR and contracts to Lean (trusted) |

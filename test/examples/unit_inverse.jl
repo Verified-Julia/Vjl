@@ -3,7 +3,7 @@
 
 using Nemo, Test, VJL
 
-include("../examples/Nemo/UnitInverse.jl")
+include("../../examples/Nemo/UnitInverse.jl")
 
 @testset "Nemo inverse of an integer unit" begin
     @test which(inv, (ZZRingElem,)).module === Nemo

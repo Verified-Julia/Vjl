@@ -18,7 +18,7 @@ function, edits to other functions and moved lines. The goal also mentions the s
 line of the operation, as in `@L3`. Each goal carries a second, older name in its tag, in
 which repeats of a kind are numbered in order of appearance (`f.entry.overflow.3`); `case`
 accepts both, but the older one moves when an obligation of the same kind is added before
-it. `julia test/case_names.jl X.jl X.lean` rewrites the cases of a proof and its local
+it. `julia scripts/case_names.jl X.jl X.lean` rewrites the cases of a proof and its local
 modules to site names. A case that starts with `show Obl _ _ (...)` fails at its first
 line when an edit moves its name to another obligation.
 
@@ -80,7 +80,7 @@ value of a reassigned parameter is `x_2`; `#vjl_hint f` lists the names. A value
 call is named after the callee's parameter (`x'`). When a goal shows two values with one
 name, the older value and its facts get a suffix (`x'_1`, `x'_1_len`, `fill!_post_1`).
 Branch conditions are anonymous. A Boolean condition appears as the proposition, never as
-`decide p = true`. `julia test/hyp_names.jl X.jl X.lean` rewrites a proof that fetches
+`decide p = true`. `julia scripts/hyp_names.jl X.jl X.lean` rewrites a proof that fetches
 hypotheses by statement, `have h : T := by with_reducible assumption`, to use these names.
 
 ## Proof files

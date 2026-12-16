@@ -1,7 +1,7 @@
 # Copyright (c) 2026 Kamila Szewczyk, Simon Brandhorst, Tobias Schnieders
 # SPDX-License-Identifier: AGPL-3.0-only
 
-include("../array_growth_fixture.jl")
+include("../fixtures/array_growth_fixture.jl")
 
 function grow_small!(a::Vector{Int64}, x::Int64)
     @modifies a

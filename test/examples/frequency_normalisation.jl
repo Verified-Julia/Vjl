@@ -5,7 +5,7 @@ using Test
 using Random
 using VJL
 
-include(joinpath(@__DIR__, "..", "examples", "algorithms", "FrequencyNormalisation.jl"))
+include(joinpath(@__DIR__, "..", "..", "examples", "algorithms", "FrequencyNormalisation.jl"))
 
 function exhaustive_likelihood(counts, budget)
     function best(i, remaining)
