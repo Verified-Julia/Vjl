@@ -116,7 +116,7 @@ sandbox_hint() {
         podman run --security-opt unmask=/proc/* ...
         docker run --security-opt seccomp=unconfined --security-opt apparmor=unconfined \
                    --security-opt systempaths=unconfined ...
-      (or --privileged). See README.md, "Installation".
+      (or --privileged). See docs/installation.md.
 EOF
     else
         cat <<'EOF'
@@ -125,7 +125,7 @@ EOF
         sysctl user.max_user_namespaces                (must be > 0)
         sysctl kernel.apparmor_restrict_unprivileged_userns
       On Ubuntu with AppArmor restrictions enabled, an administrator can load
-      the packaged bwrap-userns-restrict profile. See README.md, "Installation".
+      the packaged bwrap-userns-restrict profile. See docs/installation.md.
 EOF
     fi
 }

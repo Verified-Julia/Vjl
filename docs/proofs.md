@@ -53,7 +53,7 @@ Other modules of `lean/Vjl/Proof/` state general facts that a proof need not pro
 
 `examples/basics/StrideFill.lean` uses `Tabulates` and the bit laws for a strided table fill.
 
-Each supported operation (see [Supported Julia](../README.md#supported-julia)) has a
+Each supported operation (see [Supported Julia](supported-julia.md)) has a
 symbolic rule, so its result appears in the goals in the
 words of the contracts: `sum(v)` as `v.sum`, `reverse(v)` as `v.reverse`, `x in v` as
 `x ∈ v`, `a == b` on integer vectors as `a = b`, `first(v)` and `last(v)` as `v⟦1⟧` and
