@@ -1,7 +1,6 @@
 # Quickstart
 
-These steps assume the `vjl` alias from the [README](../README.md#installation) and a shell
-in the checkout.
+These steps assume the `vjl` alias from the [README](../README.md#installation).
 
 ## Verify an example
 
@@ -25,8 +24,8 @@ end
 ```
 
 `vjl verify Add.jl` rejects it and prints the open goal `add.entry.overflow.add(a,b)`, which
-asks for `IntTy.i64.InRange (a + b)`: the code wraps on overflow, the contract does not. A
-precondition closes it:
+asks for `IntTy.i64.InRange (a + b)`: the code wraps on overflow, the contract does not. Adding
+a precondition solves it:
 
 ```julia
 function add(a::Int64, b::Int64)
@@ -42,7 +41,7 @@ verified: add(::Int64, ::Int64)
 
 ## Write a proof
 
-Most functions need no proof file. When a goal needs more than a better contract, start
+Many functions need no proof file. When a goal needs more than a better contract, start
 from the automatic proof and work on the goals `check` shows:
 
 ```sh
