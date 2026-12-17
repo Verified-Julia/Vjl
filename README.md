@@ -8,28 +8,21 @@ the program meets its contract only if the Lean kernel checks it. A verified fun
 terminates on every input that meets `@requires`. It returns a result meeting `@ensures`.
 
 ```julia
-function find(v::Vector{Int64}, x::Int64)
-    @ensures (result == 0 && !any(k -> v[k] == x, 1:length(v))) ||
-             (1 <= result <= length(v) && v[result] == x)
-    for i in 1:length(v)
-        @invariant all(k -> v[k] != x, 1:i-1)
-        @decreases length(v) - i
-        if v[i] == x
-            return i
-        end
-    end
-    return 0
+function add(a::Int64, b::Int64)
+    @requires typemin(Int64) <= a + b <= typemax(Int64)
+    @ensures result == a + b
+    return a + b
 end
 ```
 
 ```
-$ vjl verify examples/basics/Find.jl
-verified: find(::Vector{Int64}, ::Int64)
+$ vjl verify Add.jl
+verified: add(::Int64, ::Int64)
 ```
 
 ## Installation
 
-VJL runs in a container, built with Podman on x86-64 Linux:
+VJL runs in a Podman container on x86-64 Linux:
 
 ```sh
 git clone https://github.com/Verified-Julia/Vjl.git
@@ -38,25 +31,9 @@ podman build -t vjl .
 alias vjl='podman run --rm --security-opt "unmask=/proc/*" -v "$PWD:/work:Z" vjl'
 vjl doctor
 ```
+See [docs/installation.md](docs/installation.md) for other installation methods.
 
-The alias runs `vjl` on the files below the current directory.
-[docs/installation.md](docs/installation.md) describes an installation without a
-container.
-
-## Documentation
-
-Start with the [quickstart](docs/quickstart.md).
-
-| File | Contents |
-| --- | --- |
-| [docs/commands.md](docs/commands.md) | Commands, verdicts and environment variables |
-| [docs/contracts.md](docs/contracts.md) | Annotations and the meaning of contracts |
-| [docs/proofs.md](docs/proofs.md) | Goals, proof files and tactics |
-| [docs/supported-julia.md](docs/supported-julia.md) | The Julia that VJL compiles |
-| [docs/packages.md](docs/packages.md) | Verifying a Julia package |
-| [docs/editor.md](docs/editor.md) | Language server and editors |
-| [docs/examples.md](docs/examples.md) | The verified programs in `examples/` |
-| [docs/architecture.md](docs/architecture.md) | How it works and where the code is |
+When installed, start out with the [quickstart](docs/quickstart.md).
 
 ## License
 
